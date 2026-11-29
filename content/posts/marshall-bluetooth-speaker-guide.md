@@ -7,7 +7,7 @@ description: "Marshall 藍牙喇叭型號多到眼花？這篇把全系列拆成
 tags: ["藍牙喇叭", "Marshall", "音響", "無線喇叭", "3C推薦"]
 categories: ["音響"]
 slug: "marshall-bluetooth-speaker-guide"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 faq:
   - q: "Marshall 藍牙喇叭防水嗎？"
     a: "看系列。攜帶型的 Willen II、Emberton III、Middleton II 都是 IP67 防塵防水（官方標示可在 1 公尺水深浸泡 30 分鐘），Kilburn III 是 IP54 防潑水；家用型 Acton、Stanmore、Woburn（含第四代 Acton IV、Stanmore IV）需要插電使用，沒有防水設計，不要放浴室或戶外。"

@@ -7,7 +7,7 @@ description: "iPad 巧控鍵盤值得買嗎？Apple 台灣官網巧控鍵盤 5 �
 tags: ["iPad 巧控鍵盤", "Magic Keyboard", "iPad 鍵盤", "iPad 配件", "Apple"]
 categories: ["iPad 配件"]
 slug: "ipad-magic-keyboard-alternatives"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "iPad 巧控鍵盤值得買嗎"

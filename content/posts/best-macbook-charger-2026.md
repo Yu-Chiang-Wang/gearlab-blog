@@ -7,7 +7,7 @@ description: "MacBook Air 用 65W、MacBook Pro 14\" 用 96-100W、MBP 16\" 用 
 tags: ["MacBook充電器", "MacBook Air", "MacBook Pro", "GaN充電器", "Anker", "UGREEN", "綠聯", "CD275", "充電器推薦"]
 categories: ["充電器"]
 slug: "best-macbook-charger-2026"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: "/images/posts/best-macbook-charger-2026/ugreen-cd275-hero.jpg"
   alt: "綠聯 UGREEN 65W GaN 充電器 CD275 三孔 PD 版實機照,放在 MacBook Air 旁"

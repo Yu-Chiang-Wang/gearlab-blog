@@ -6,7 +6,7 @@ description: "Apple 目前同時在賣 4 款 Apple Pencil（第一代、第二�
 tags: ["Apple Pencil", "Apple Pencil Pro", "Apple Pencil USB-C", "觸控筆", "iPad 配件", "選購指南"]
 categories: ["iPad 配件"]
 slug: "apple-pencil-comparison"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "Apple Pencil 第一代、第二代、USB-C、Pro 比較"

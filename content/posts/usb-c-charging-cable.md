@@ -7,7 +7,7 @@ description: "買錯充電線比買錯充電器還常見。這篇用「兩端接
 tags: ["充電線", "Type-C", "PD快充", "USB-C", "充電器", "3C推薦"]
 categories: ["充電器"]
 slug: "usb-c-charging-cable"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 faq:
   - q: "充電線接頭種類有哪些？"
     a: "常見四種：USB-C（現在的主流，iPhone 15 後、iPad、MacBook、Android 都用）、Lightning（iPhone 14 以前的蘋果專用接口）、USB-A（傳統長方形接頭，常見於舊充電器、車充、行動電源）、Micro-USB（更早期的 Android 與小電器用，逐漸淘汰）。買線要看「兩端」各是什麼接頭，兩端都對上才能用。"

@@ -7,7 +7,7 @@ description: "iPad 保護殼、螢幕保護貼、觸控筆、鍵盤怎麼選？2
 tags: ["iPad", "iPad配件", "iPad保護殼", "Apple Pencil", "iPad鍵盤", "3C推薦"]
 categories: ["iPad配件"]
 slug: "best-ipad-accessories-2026"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "iPad 必備配件推薦 2026"

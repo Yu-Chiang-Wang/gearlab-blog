@@ -6,7 +6,7 @@ description: "USB-C PD（Power Delivery）是 USB-IF 制定的快充協定，靠
 tags: ["USB-C", "PD", "Power Delivery", "快充", "充電器", "充電線", "PPS", "PD3.1"]
 categories: ["充電器"]
 slug: "usb-c-pd-explained"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "USB-C PD 是什麼：快充原理、電壓規格與充電線選購說明"

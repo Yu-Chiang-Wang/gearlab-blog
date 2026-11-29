@@ -1,6 +1,6 @@
 # GearLab｜3C 評測選物
 
-> GearLab（yu-chiang.me）是台灣的 3C 評測選物部落格，作者王侑強，專注 iPad 平板配件與 GaN 氮化鎵充電器。內容以實際使用、實機照與公開技術資料為依據，並明確標示哪些是第一手實測、哪些是規格整理。文章含蝦皮分潤連結，售價與一般購買相同。
+> GearLab（yu-chiang.me）是台灣的 3C 評測選物部落格，作者史貝克，專注 iPad 平板配件與 GaN 氮化鎵充電器。內容以官方規格、說明書與公開技術資料為主，絕大多數為資料整理、未實機測試；作者實際使用的少數設備會另外標明。文章含蝦皮分潤連結，售價與一般購買相同。
 
 ## GaN 充電器（氮化鎵充電器）
 
@@ -19,6 +19,6 @@
 ## 關於
 
 - [關於 GearLab](https://yu-chiang.me/about/)
-- [作者：王侑強](https://yu-chiang.me/author/)
+- [作者：史貝克](https://yu-chiang.me/author/)
 - [選品標準](https://yu-chiang.me/selection-criteria/)
 - [分潤揭露](https://yu-chiang.me/affiliate-disclosure/)

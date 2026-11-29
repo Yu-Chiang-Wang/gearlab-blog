@@ -6,7 +6,7 @@ description: "2026 年的 iPad mini (A20 Pro) 螢幕從 8.3 吋加大到 8.5 吋
 tags: ["iPad mini", "iPad mini A20 Pro", "iPad保護貼", "玻璃貼", "類紙膜", "iPad配件"]
 categories: ["iPad 配件"]
 slug: "ipad-mini-a20-pro-screen-protector"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 faq:
   - q: "iPad mini A20 Pro 可以用 mini 6 或 mini 7 的保護貼嗎？"
     a: "不建議。依 Apple 官方技術規格，iPad mini (A20 Pro) 是 8.5 吋 OLED 螢幕，A17 Pro（俗稱 mini 7）與第 6 代是 8.3 吋；Apple 新聞稿也說明新款縮窄邊框、把前置相機放到橫向邊緣。保護貼是照螢幕與鏡頭位置開模的，買之前要認明商品頁寫的是「iPad mini (A20 Pro)」或「8.5 吋」。"

@@ -7,7 +7,7 @@ description: "iPad 鍵盤怎麼選？從 Logitech K380 入門款到 Combo Touch�
 tags: ["iPad鍵盤", "iPad配件", "Logitech", "巧控鍵盤", "iPad推薦"]
 categories: ["iPad 配件"]
 slug: "ipad-keyboard-2026"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "iPad 鍵盤推薦 2026"

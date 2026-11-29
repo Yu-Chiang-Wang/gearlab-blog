@@ -6,7 +6,7 @@ description: "Apple Pencil 平替怎麼挑？副廠筆到底能不能畫圖？�
 tags: ["Apple Pencil 平替", "iPad 手寫筆", "觸控筆", "iPad 配件", "電容筆", "平替筆"]
 categories: ["iPad 配件"]
 slug: "apple-pencil-alternatives-2026"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "Apple Pencil 平替推薦"

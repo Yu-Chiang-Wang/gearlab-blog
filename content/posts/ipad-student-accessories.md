@@ -7,7 +7,7 @@ description: "剛入手 iPad 的學生看這篇。預算有限不用一次買齊
 tags: ["iPad", "iPad配件", "學生", "iPad鍵盤", "GaN充電器", "3C推薦"]
 categories: ["iPad配件"]
 slug: "ipad-student-accessories"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 faq:
   - q: "學生買 iPad 一定要買鍵盤嗎？"
     a: "看用途。如果主要拿來看課程影片、做手寫筆記、滑社群，不需要鍵盤；但只要會用 iPad 打報告、回信，鍵盤的效率提升非常明顯。預算有限可以先從藍牙鍵盤（如羅技 K380）入門，不必一步到位買原廠巧控鍵盤。"

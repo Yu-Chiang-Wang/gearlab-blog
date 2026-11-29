@@ -7,7 +7,7 @@ description: "iPad 支架分成磁吸隱形支架、桌上型支架、支架型�
 tags: ["iPad支架", "iPad配件", "MOFT", "iPad保護殼"]
 categories: ["iPad 配件"]
 slug: "ipad-stand-2026"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "iPad 支架推薦 2026：四類支架差異與各款 iPad 官方重量對照"

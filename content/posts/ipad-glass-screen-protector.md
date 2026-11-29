@@ -6,7 +6,7 @@ description: "iPad 玻璃貼怎麼挑？先搞懂「9H 硬度」其實不代表�
 tags: ["iPad玻璃貼", "iPad保護貼", "抗藍光", "霧面保護貼", "秒貼", "iPad配件"]
 categories: ["iPad 配件"]
 slug: "ipad-glass-screen-protector"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 faq:
   - q: "iPad 一定要貼玻璃貼嗎？"
     a: "不是必要，但多數人建議貼。iPad 螢幕本身有原廠疏油層，裸用手感其實最好，問題在於它面積大、單獨換螢幕的維修費很高，而日常最常見的損傷不是摔破而是刮傷——放包包裡跟鑰匙磨、桌上拖行、用觸控筆時夾到砂粒。花幾百塊貼一片，是用小錢買掉一個高額風險。如果你的 iPad 固定放在家裡桌上、幾乎不外出，不貼也完全合理。"

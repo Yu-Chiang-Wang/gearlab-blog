@@ -6,7 +6,7 @@ description: "iPad 接 Hub 最常踩的雷不是買到爛貨，而是規格跟 i
 tags: ["iPad Hub", "USB-C Hub", "集線器", "iPad配件", "外接螢幕", "PD充電"]
 categories: ["iPad 配件"]
 slug: "ipad-usb-c-hub-guide"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "iPad USB-C Hub 怎麼選：接口、PD 充電與外接螢幕規格說明"

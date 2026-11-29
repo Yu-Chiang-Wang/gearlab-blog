@@ -6,7 +6,7 @@ description: "無線鍵盤滑鼠組怎麼選？從羅技 Pebble 2、MK470 Slim�
 tags: ["無線鍵盤滑鼠組", "鍵盤滑鼠組", "無線鍵盤", "無線滑鼠", "Logitech", "羅技"]
 categories: ["桌面配件"]
 slug: "wireless-keyboard-mouse-combo"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "無線鍵盤滑鼠組推薦"

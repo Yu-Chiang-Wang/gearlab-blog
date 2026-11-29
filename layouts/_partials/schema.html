@@ -41,7 +41,7 @@
   "name" "GearLab"
   "url" (printf "%s/" $siteURL)
   "logo" (printf "%s/apple-touch-icon.svg" $siteURL)
-  "founder" (dict "@type" "Person" "name" "王侑強" "url" (printf "%s/author/" $siteURL) "address" (dict "@type" "PostalAddress" "addressCountry" "TW"))
+  "founder" (dict "@type" "Person" "name" "史貝克" "url" (printf "%s/author/" $siteURL) "address" (dict "@type" "PostalAddress" "addressCountry" "TW"))
   "areaServed" "TW"
   "sameAs" slice -}}
 {{- $website := dict
@@ -57,7 +57,7 @@
 
 {{- /* Article (single posts only) */ -}}
 {{- if and .IsPage (eq .Section "posts") -}}
-{{- $author := .Params.author | default "王侑強 / GearLab" -}}
+{{- $author := .Params.author | default "史貝克 / GearLab" -}}
 {{- $cover := "" -}}
 {{- with .Params.cover -}}
   {{- with .image -}}

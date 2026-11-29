@@ -7,7 +7,7 @@ description: "GaN 充電器（氮化鎵充電器）缺點有三：同瓦數價�
 tags: ["GaN充電器", "氮化鎵充電器", "充電器", "3C", "iPad", "MacBook"]
 categories: ["充電器"]
 slug: "what-is-gan-charger"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "氮化鎵充電器（GaN）三大缺點、安全性與選購重點"

@@ -7,7 +7,7 @@ description: "2026 年的新 iPad mini（A20 Pro）機身比第 6 代與 A17 Pro
 tags: ["iPad mini", "iPad保護殼", "iPad配件", "Apple Pencil"]
 categories: ["iPad 配件"]
 slug: "ipad-mini-case-2026"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "iPad mini 保護殼推薦 2026：A20 Pro 與 mini 6／A17 Pro 機身尺寸對照"

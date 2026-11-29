@@ -8,7 +8,7 @@ tags: ["GaN充電器", "充電器推薦", "3C", "iPad", "MacBook", "Anker", "UGR
 categories: ["充電器"]
 slug: "best-gan-charger-2026"
 aliases: ["/posts/gan-charger-wattage-guide/"]
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 faq:
   - q: "GaN 充電器需要 BSMI 認證嗎？"
     a: "需要。充電器屬於台灣應施檢驗品項，合法販售必須通過 BSMI 認證，包裝或機身上會有「R」開頭的商品檢驗標識。購買前在商品頁或包裝上確認有這個標識；來路不明的廉價款常常沒有，長時間插著使用的東西，不建議省這個錢。"

@@ -7,7 +7,7 @@ description: "iPad Air 11\" 保護殼／保護套怎麼選？M4、M3、M2 尺寸
 tags: ["iPad Air", "iPad保護殼", "iPad配件", "ESR", "TORRAS", "Spigen"]
 categories: ["iPad 配件"]
 slug: "ipad-air-case-2026"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "iPad Air 11 吋保護殼推薦 2026"

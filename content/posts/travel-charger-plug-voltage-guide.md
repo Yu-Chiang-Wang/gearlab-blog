@@ -6,7 +6,7 @@ description: "出國前最容易搞混的是電壓和插頭：先翻到充電器
 tags: ["出國充電器", "旅行充電器", "轉接頭", "插座", "電壓", "GaN充電器"]
 categories: ["充電器"]
 slug: "travel-charger-plug-voltage-guide"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "出國充電器怎麼選：各國插座型號、電壓與轉接頭速查說明"

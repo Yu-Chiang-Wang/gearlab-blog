@@ -6,7 +6,7 @@ description: "Emberton III 0.67 公斤、Middleton II 1.8 公斤，同為 IP67�
 tags: ["Marshall", "Emberton", "Middleton", "藍牙喇叭", "音響", "型號比較"]
 categories: ["音響"]
 slug: "marshall-emberton-iii-vs-middleton-ii"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "Marshall Emberton III 與 Middleton II 攜帶型藍牙喇叭官方規格對照說明"

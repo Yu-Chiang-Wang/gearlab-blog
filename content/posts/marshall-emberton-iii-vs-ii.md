@@ -6,7 +6,7 @@ description: "Emberton III 上市後，II 沒有下架、還常有降價。這�
 tags: ["Marshall", "Emberton", "藍牙喇叭", "音響", "世代比較"]
 categories: ["音響"]
 slug: "marshall-emberton-iii-vs-ii"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "Marshall Emberton III 與 Emberton II 兩代規格差異對照說明"

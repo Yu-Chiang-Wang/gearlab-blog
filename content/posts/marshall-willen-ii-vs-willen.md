@@ -6,7 +6,7 @@ description: "Marshall Willen II 和一代 Willen 外型幾乎一樣，差在哪
 tags: ["Marshall", "Willen", "藍牙喇叭", "音響", "世代比較"]
 categories: ["音響"]
 slug: "marshall-willen-ii-vs-willen"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "Marshall Willen 一代與 Willen II 兩代規格差異對照說明"

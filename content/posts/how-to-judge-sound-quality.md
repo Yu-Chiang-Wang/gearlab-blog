@@ -7,7 +7,7 @@ description: "瓦數越大音質越好？頻率響應範圍越寬越厲害？這
 tags: ["音質", "藍牙喇叭", "音響", "耳機", "選購知識"]
 categories: ["音響"]
 slug: "how-to-judge-sound-quality"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 faq:
   - q: "喇叭瓦數越大，音質越好嗎？"
     a: "不是。瓦數（W）是擴大機的功率，決定的是「能推多大聲」和聲音的餘裕度，不是音質本身。換算上，功率加倍只多約 3dB；要讓人耳覺得「響一倍」，功率大約要 10 倍。瓦數也不保證更大聲：Marshall 官方規格中，Acton IV 的低音擴大機是 60W、Acton III 是 30W，兩代標示的最大音壓同為 95 dB @ 1 m。瓦數要對應空間大小來看，不是越大越好。"

@@ -6,7 +6,7 @@ description: "GaN（氮化鎵）充電器和傳統矽充電器最實際的差別
 tags: ["GaN充電器", "氮化鎵充電器", "傳統充電器", "充電器", "SiC", "選購"]
 categories: ["充電器"]
 slug: "gan-vs-traditional-charger"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "GaN 充電器 vs 傳統充電器：差在哪、該不該換一次看懂"

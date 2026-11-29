@@ -7,7 +7,7 @@ description: "iPad 類紙膜怎麼選？先分清楚肯特紙與上質紙的阻�
 tags: ["iPad類紙膜", "類紙膜", "iPad保護貼", "Apple Pencil", "肯特紙", "iPad配件"]
 categories: ["iPad 配件"]
 slug: "ipad-paper-like-screen-protector"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 faq:
   - q: "iPad 類紙膜值得買嗎？"
     a: "看你用不用觸控筆。有在用 Apple Pencil 手寫筆記或畫圖，類紙膜是 CP 值最高的升級之一——螢幕玻璃太滑，筆尖容易打滑、寫久了手會累，加了阻力之後控筆穩很多。完全不用觸控筆、主要拿來看影片追劇的話，類紙膜只會讓畫質變糊，買一般高清玻璃貼就好。"

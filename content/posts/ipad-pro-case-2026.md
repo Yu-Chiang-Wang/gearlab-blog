@@ -7,7 +7,7 @@ description: "iPad Pro 保護殼最常買錯的不是款式，是機型：M4／M
 tags: ["iPad Pro", "iPad保護殼", "iPad配件", "ESR", "Spigen", "Logitech"]
 categories: ["iPad 配件"]
 slug: "ipad-pro-case-2026"
-author: "王侑強 / GearLab"
+author: "史貝克 / GearLab"
 cover:
   image: ""
   alt: "iPad Pro 保護殼推薦 2026：各代尺寸對照與選購方式"
