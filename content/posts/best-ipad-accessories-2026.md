@@ -65,7 +65,7 @@ iPad Pro 12.9" 本身就接近 700g，加上厚重保護殼會很累。出門機
 
 **ESR 輕薄透明保護殼｜入門款 NT$800 起（ESR 官方旗艦店，2026-11-12 查）**
 
-[在蝦皮 ESR 官方旗艦店查看巧拼系列保護套](https://s.shopee.tw/3LSKOCgPY1)
+[在蝦皮 ESR 官方旗艦店查看巧拼系列保護套](https://s.shopee.tw/AUw0v6NqJG)
 
 - 重量輕（約 100g 以下）、不增加太多厚度
 - 透明款保留 iPad 原本外觀
@@ -74,7 +74,7 @@ iPad Pro 12.9" 本身就接近 700g，加上厚重保護殼會很累。出門機
 
 **TORRAS 磁吸支架保護殼｜高 CP 值 NT$800–1,200**
 
-[在蝦皮查看 TORRAS iPad 支點保護殼](https://s.shopee.tw/4fszF125VD)
+[在蝦皮查看 TORRAS iPad 支點保護殼](https://s.shopee.tw/AKcainOTeF)
 
 - 內建多角度磁吸支架，不需額外買支架
 - 背蓋硬質 + 邊框軟質，保護力與手感兼顧
@@ -103,7 +103,7 @@ iPad Pro 12.9" 本身就接近 700g，加上厚重保護殼會很累。出門機
 
 **ESR 類紙膜｜高 CP 值 NT$500–700**
 
-[在蝦皮查看 ESR 書寫類紙膜](https://s.shopee.tw/4VZZ2i2iqC)
+[在蝦皮查看 ESR 書寫類紙膜](https://s.shopee.tw/9V3TjGReL6)
 
 - 觸控筆書寫阻力適中，模擬紙張手感
 - 可拆卸設計：不用觸控筆時可取下恢復高清畫質
@@ -111,7 +111,7 @@ iPad Pro 12.9" 本身就接近 700g，加上厚重保護殼會很累。出門機
 
 **Paperlike 類紙膜｜旗艦 NT$900–1,200**
 
-[在蝦皮查看 Paperlike 類紙膜](https://s.shopee.tw/4LG8qP3MBB)
+[在蝦皮查看 Paperlike 類紙膜](https://s.shopee.tw/9Kk3WxSHg5)
 
 - 類紙膜品類的口碑代表作，書寫手感最接近紙
 - 德國品牌，品質一致性高
@@ -182,7 +182,7 @@ Apple Pencil 依 iPad 型號分為不同版本，**買錯就不能用**，這是
 
 **羅技 K380 多裝置藍牙鍵盤｜預算首選 NT$1,000–1,400**
 
-[在蝦皮查看 羅技 K380 藍牙鍵盤](https://s.shopee.tw/4Awie63zWA)
+[在蝦皮查看 羅技 K380 藍牙鍵盤](https://s.shopee.tw/9pgK7sQNfC)
 
 - 支援三台裝置快速切換（iPad + iPhone + 電腦都能用）
 - 重量僅 423g，旅行攜帶方便
@@ -192,7 +192,7 @@ Apple Pencil 依 iPad 型號分為不同版本，**買錯就不能用**，這是
 
 **Logitech Combo Touch｜NT$3,990（iPad Pro 13 吋 M4／M5 版，蝦皮 2026-09-28 查）**
 
-[在蝦皮查看 Logitech Combo Touch 鍵盤保護套](https://s.shopee.tw/40dIRn4cr9)
+[在蝦皮查看 Logitech Combo Touch 鍵盤保護套](https://s.shopee.tw/2BGszpSRE2)
 
 - 含鍵盤 + 觸控板 + 保護殼三合一
 - 透過 Smart Connector 連接，免藍牙、免充電
