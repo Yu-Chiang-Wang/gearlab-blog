@@ -16,12 +16,12 @@ itemlist:
     position: 1
     brand: "Logitech"
     description: "入門首選，三設備快速切換、輕巧通勤"
-    url: "https://s.shopee.tw/4Awie63zWA"
+    url: "https://s.shopee.tw/60TbySvtGD"
   - name: "Logitech Combo Touch 鍵盤保護套"
     position: 2
     brand: "Logitech"
     description: "旗艦一體式，鍵盤＋觸控板＋保護套三合一"
-    url: "https://s.shopee.tw/40dIRn4cr9"
+    url: "https://s.shopee.tw/6VPsZNtzFK"
   - name: "Apple Magic Keyboard"
     position: 3
     brand: "Apple"
@@ -113,7 +113,7 @@ K380 適合「想加鍵盤但還不確定需不需要觸控板」的 iPad 用戶
 
 **價差：** 不需要觸控板的人，K380 和 Apple 巧控鍵盤（NT$8,790 起）的價差超過 NT$7,000。
 
-👉 [Logitech K380 蝦皮選購](https://s.shopee.tw/4Awie63zWA)
+👉 [Logitech K380 蝦皮選購](https://s.shopee.tw/60TbySvtGD)
 
 ---
 
@@ -138,7 +138,7 @@ Combo Touch 是 Logitech 目前最完整的 iPad 鍵盤方案，三件合一：
 
 **誰值得買：** 不是每個 iPad 用戶都需要這個等級；如果你已經在猶豫「要買 MacBook 還是用 iPad Pro 取代」，鍵盤＋觸控板＋保護套三合一的形態最接近筆電用法。
 
-👉 [Logitech Combo Touch iPad Pro 13" 蝦皮選購](https://s.shopee.tw/40dIRn4cr9)
+👉 [Logitech Combo Touch iPad Pro 13" 蝦皮選購](https://s.shopee.tw/6VPsZNtzFK)
 
 ---
 
@@ -251,7 +251,7 @@ Apple **沒有**為 iPad mini 推出原廠鍵盤，官網的說法是 iPad 與 A
 - **K380**（本文 No.1）：三設備切換，mini + 手機 + 電腦一起用最方便
 - **羅技 Keys-To-Go 2**：官網定位「極致便攜鍵盤，附保護蓋」，支援 iPadOS，可連最多三個裝置，適合跟 mini 一起塞進小包
 
-👉 [羅技 Keys-To-Go 2（蝦皮 Logitech 羅技官方旗艦館）](https://s.shopee.tw/5fqFAQdc6R)，商品頁標價 NT$2,590（2026-11-12 查，實際價格依顏色與活動浮動）
+👉 [羅技 Keys-To-Go 2（蝦皮 Logitech 羅技官方旗艦館）](https://s.shopee.tw/6L6SN4ucaJ)，商品頁標價 NT$2,590（2026-11-12 查，實際價格依顏色與活動浮動）
 
 mini 本身不能磁吸站立，搭配有支架功能的保護殼會比較好打字。
 

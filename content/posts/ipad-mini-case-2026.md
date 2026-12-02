@@ -90,11 +90,11 @@ faq:
 
 | 款式 | 賣場 | 類型 | 2026-10-30 價格 | 下單前確認 |
 |---|---|---|---:|---|
-| [爆款變形皮套](https://s.shopee.tw/6VP1TQ090l) | 兔兔丟了m | 可摺立架的變形皮套 | NT$288 | 規格選單選 mini 6／7 |
-| [變形亞克力背板帶筆槽](https://s.shopee.tw/7AeiGdxbf5) | 兔兔丟了m | 透明背板＋筆槽 | NT$288 | 筆槽放得下你那支筆 |
-| [二代變形皮套 亞克力背板](https://s.shopee.tw/6fiRfizVfw) | 九圓科技 | 透明背板＋變形立架 | NT$288 | 規格選單選 mini 6／7 |
-| [美背變形帶筆槽保護套](https://s.shopee.tw/5LD45H4aNY) | 優兜のYMHW | 防摔軟殼＋筆槽 | NT$256 | 同一頁也賣 mini 5，選單別選錯 |
-| [360° 旋轉殼](https://s.shopee.tw/7Ky8SwwyK0) | Gadget Fusion | 可直橫旋轉的支架殼 | NT$129 | 規格選單選 mini 6／7 |
+| [爆款變形皮套](https://s.shopee.tw/6VPsZO850D) | 兔兔丟了m | 可摺立架的變形皮套 | NT$288 | 規格選單選 mini 6／7 |
+| [變形亞克力背板帶筆槽](https://s.shopee.tw/60TbyT9z18) | 兔兔丟了m | 透明背板＋筆槽 | NT$288 | 筆槽放得下你那支筆 |
+| [二代變形皮套 亞克力背板](https://s.shopee.tw/6An2Am9LgB) | 九圓科技 | 透明背板＋變形立架 | NT$288 | 規格選單選 mini 6／7 |
+| [美背變形帶筆槽保護套](https://s.shopee.tw/5fqlZrBFh6) | 優兜のYMHW | 防摔軟殼＋筆槽 | NT$256 | 同一頁也賣 mini 5，選單別選錯 |
+| [360° 旋轉殼](https://s.shopee.tw/5qABmAAcM9) | Gadget Fusion | 可直橫旋轉的支架殼 | NT$129 | 規格選單選 mini 6／7 |
 
 - **規格選單是最容易出錯的地方**：這類賣場常把 Air、Pro、mini 甚至不同世代放在同一頁，選單選錯就會收到別的尺寸。
 - 拿的是 A20 Pro：上表都不適用，先看第二節的原廠款，或等賣場把 A20 Pro 加進相容清單。

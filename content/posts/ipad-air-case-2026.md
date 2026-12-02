@@ -16,22 +16,22 @@ itemlist:
     position: 1
     brand: "ESR"
     description: "輕薄入門款，透明背蓋＋四角氣囊，ESR 官方旗艦店 NT$800 起"
-    url: "https://s.shopee.tw/3LSKOCgPY1"
+    url: "https://s.shopee.tw/9zzkjoLpgu"
   - name: "TORRAS 圖拉斯支點保護殼"
     position: 2
     brand: "TORRAS"
     description: "CP 值首選，內建多角度磁吸支架二合一"
-    url: "https://s.shopee.tw/4fszF125VD"
+    url: "https://s.shopee.tw/AAJAw7LCLx"
   - name: "ESR 眾置可升降雙用款"
     position: 3
     brand: "ESR"
     description: "多角度進階，升降支架、銷量破千"
-    url: "https://s.shopee.tw/7AaOIrpId3"
+    url: "https://s.shopee.tw/AKcb8QKZ10"
   - name: "Spigen Ultra Hybrid Pro"
     position: 4
     brand: "Spigen"
     description: "軍規防摔＋透明背蓋，保護力取向"
-    url: "https://s.shopee.tw/6fe7hwrCdy"
+    url: "https://s.shopee.tw/AUw1KjJvg3"
   - name: "Apple Smart Folio"
     position: 5
     brand: "Apple"
@@ -75,13 +75,13 @@ faq:
 
 | # | 商品 | 蝦皮售價（近期觀察） | 類型 | 一句話特色 | 連結 |
 |---|---|---|---|---|---|
-| 1 | ESR 巧拼系列 | NT$800 起（ESR 官方旗艦店，2026-11-12 查）| 透明背蓋 + 折疊翻蓋 | 輕薄入門、四角氣囊 | [蝦皮](https://s.shopee.tw/3LSKOCgPY1) |
-| 2 | TORRAS 圖拉斯支點 | NT$800–1,200 | 磁吸 + 多角度支架 | CP 值首選、不用買支架 | [蝦皮](https://s.shopee.tw/4fszF125VD) |
-| 3 | ESR 眾置可升降雙用款 | NT$1,799 | 翻蓋 + 升降支架 | 多角度進階、銷量破千 | [蝦皮](https://s.shopee.tw/7AaOIrpId3) |
-| 4 | Spigen Ultra Hybrid Pro | NT$1,690 | 透明 + 軍規防摔 | 設計感 + 高保護力 | [蝦皮](https://s.shopee.tw/6fe7hwrCdy) |
+| 1 | ESR 巧拼系列 | NT$800 起（ESR 官方旗艦店，2026-11-12 查）| 透明背蓋 + 折疊翻蓋 | 輕薄入門、四角氣囊 | [蝦皮](https://s.shopee.tw/9zzkjoLpgu) |
+| 2 | TORRAS 圖拉斯支點 | NT$800–1,200 | 磁吸 + 多角度支架 | CP 值首選、不用買支架 | [蝦皮](https://s.shopee.tw/AAJAw7LCLx) |
+| 3 | ESR 眾置可升降雙用款 | NT$1,799 | 翻蓋 + 升降支架 | 多角度進階、銷量破千 | [蝦皮](https://s.shopee.tw/AKcb8QKZ10) |
+| 4 | Spigen Ultra Hybrid Pro | NT$1,690 | 透明 + 軍規防摔 | 設計感 + 高保護力 | [蝦皮](https://s.shopee.tw/AUw1KjJvg3) |
 | 5 | Apple 聰穎雙面夾（Smart Folio） | NT$2,590（Apple 官網） | 原廠折疊翻蓋 | 掀開自動喚醒、官方相容 M4／M3／M2 | [Apple 官網](https://www.apple.com/tw/shop/ipad/ipad-accessories/all-accessories/cases-protectors) |
 
-> 番外加碼：[MOFT Snap 磁吸支架](https://s.shopee.tw/70Gy6Ypvy0)（NT$799）— 不是保護殼，但可搭配上面任一款使用，提供多角度。
+> 番外加碼：[MOFT Snap 磁吸支架](https://s.shopee.tw/9Kk3waON2q)（NT$799）— 不是保護殼，但可搭配上面任一款使用，提供多角度。
 
 ---
 
@@ -124,7 +124,7 @@ iPad Air 11" 的痛點：
 
 ## 第 1 推薦：ESR 巧拼系列｜輕薄入門款（NT$800 起）
 
-[在蝦皮 ESR 官方旗艦店查看巧拼系列保護套](https://s.shopee.tw/3LSKOCgPY1)
+[在蝦皮 ESR 官方旗艦店查看巧拼系列保護套](https://s.shopee.tw/9zzkjoLpgu)
 
 **為什麼選它：** 蝦皮上 iPad 保護殼長銷款之一（ESR 官方旗艦店銷量 3,000+，2026-11-12 查），是這份清單裡的輕薄翻蓋款。官方旗艦店標價 NT$800 起，實際價格依機型與款式而異，以商品頁為準。
 
@@ -145,7 +145,7 @@ iPad Air 11" 的痛點：
 
 ## 第 2 推薦：TORRAS 圖拉斯支點保護殼｜CP 值首選（NT$800–1,200）
 
-[在蝦皮查看 TORRAS 圖拉斯支點保護殼](https://s.shopee.tw/4fszF125VD)
+[在蝦皮查看 TORRAS 圖拉斯支點保護殼](https://s.shopee.tw/AAJAw7LCLx)
 
 **為什麼選它：** 內建多角度磁吸支架，等於「保護殼 + 平板支架」二合一，省一筆配件錢。
 
@@ -165,7 +165,7 @@ iPad Air 11" 的痛點：
 
 ## 第 3 推薦：ESR 眾置系列可升降雙用款｜多角度進階（NT$1,799）
 
-[在蝦皮查看 ESR 眾置系列可升降雙用款](https://s.shopee.tw/7AaOIrpId3)
+[在蝦皮查看 ESR 眾置系列可升降雙用款](https://s.shopee.tw/AKcb8QKZ10)
 
 **為什麼選它：** 蝦皮銷量破 1,000 件、ESR 億色官方旗艦店出品，是「想升級但不想跳 Apple Smart Folio」的中間選項。
 
@@ -185,7 +185,7 @@ iPad Air 11" 的痛點：
 
 ## 第 4 推薦：Spigen Ultra Hybrid Pro｜透明 + 軍規防摔（NT$1,690）
 
-[在蝦皮查看 Spigen Ultra Hybrid Pro](https://s.shopee.tw/6fe7hwrCdy)
+[在蝦皮查看 Spigen Ultra Hybrid Pro](https://s.shopee.tw/AUw1KjJvg3)
 
 **為什麼選它：** Spigen 是以「防摔 + 透明殼」路線知名的國際配件品牌，這款主打透明背蓋與防摔結構並存。
 
@@ -223,7 +223,7 @@ iPad Air 11" 的痛點：
 
 ## 番外加碼：MOFT Snap 磁吸支架（NT$799）
 
-[在蝦皮查看 MOFT Snap 磁吸平板支架](https://s.shopee.tw/70Gy6Ypvy0)
+[在蝦皮查看 MOFT Snap 磁吸平板支架](https://s.shopee.tw/9Kk3waON2q)
 
 不是保護殼，但很多人忽略：**保護殼 + 外接支架**的彈性比「支架型保護殼」更高。
 

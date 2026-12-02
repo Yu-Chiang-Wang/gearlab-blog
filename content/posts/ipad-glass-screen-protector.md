@@ -26,32 +26,32 @@ itemlist:
     position: 1
     brand: "兔兔丟了m"
     description: "綜合首選，抗藍光基本盤、銷量 10 萬＋，NT$108"
-    url: "https://s.shopee.tw/60QuZpMLmZ"
+    url: "https://s.shopee.tw/1qe30nuyje"
   - name: "CW iPad 抗藍光保護貼"
     position: 2
     brand: "CW"
     description: "機型覆蓋最廣，銷量 20 萬＋的全系列長銷款"
-    url: "https://s.shopee.tw/6AkKm8LiRa"
+    url: "https://s.shopee.tw/1gKcoUvc4d"
   - name: "Q哥 iPad 保護貼 玻璃貼"
     position: 3
     brand: "Q哥"
     description: "預算派，NT$69 高清基本款、銷量 10 萬＋"
-    url: "https://s.shopee.tw/7VFiMaGdjy"
+    url: "https://s.shopee.tw/3VmGzrodM0"
   - name: "CW iPad 霧面玻璃貼（電競款）"
     position: 4
     brand: "CW"
     description: "霧面抗眩光，戶外與遊戲手感取向"
-    url: "https://s.shopee.tw/2gASbhZ2Y6"
+    url: "https://s.shopee.tw/3LSqnYpGgz"
   - name: "兔兔丟了m 拒絕手殘秒貼玻璃貼"
     position: 5
     brand: "兔兔丟了m"
     description: "怕貼歪首選，附秒貼定位工具、銷量 4 萬＋"
-    url: "https://s.shopee.tw/3VjZbEVrrL"
+    url: "https://s.shopee.tw/3qP7OTnMg6"
   - name: "膜仕優品 超清晰無色抗藍光玻璃貼"
     position: 6
     brand: "膜仕優品"
     description: "頂規，主打無色抗藍光、不犧牲色彩準確度"
-    url: "https://s.shopee.tw/2qTso0YPD9"
+    url: "https://s.shopee.tw/1LhmPt5t72"
 ---
 
 > 本文含蝦皮分潤連結，如您透過連結完成購買，作者將獲得分潤回饋，實際售價與一般購買相同。榜單依「使用情境對應」「蝦皮商品頁標示」「累積銷量」綜合排列，售價為近期觀察值，請點連結確認最新報價。
@@ -133,12 +133,12 @@ iPad 這幾年的命名混亂到不合理：iPad Air 11 吋／13 吋、iPad Pro 
 
 | # | 商品 | 蝦皮售價（近期觀察） | 類型 | 一句話特色 | 連結 |
 |---|---|---|---|---|---|
-| 1 | 兔兔丟了m 抗藍光玻璃貼 | NT$108 | 抗藍光 | 綜合首選、銷量 10 萬＋ | [蝦皮](https://s.shopee.tw/60QuZpMLmZ) |
-| 2 | CW iPad 抗藍光保護貼 | NT$109 | 抗藍光 | 機型覆蓋最廣、銷量 20 萬＋ | [蝦皮](https://s.shopee.tw/6AkKm8LiRa) |
-| 3 | Q哥 iPad 保護貼 | NT$69 | 高清 | 預算派、銷量 10 萬＋ | [蝦皮](https://s.shopee.tw/7VFiMaGdjy) |
-| 4 | CW iPad 霧面玻璃貼（電競） | NT$149 | 霧面 | 抗眩光、戶外與遊戲取向 | [蝦皮](https://s.shopee.tw/2gASbhZ2Y6) |
-| 5 | 兔兔「拒絕手殘」秒貼款 | NT$278 | 秒貼 + 抗藍光 | 怕貼歪首選、附定位工具 | [蝦皮](https://s.shopee.tw/3VjZbEVrrL) |
-| 6 | 膜仕優品 超清晰無色抗藍光 | NT$289 | 無色抗藍光 | 頂規、不犧牲色彩準確度 | [蝦皮](https://s.shopee.tw/2qTso0YPD9) |
+| 1 | 兔兔丟了m 抗藍光玻璃貼 | NT$108 | 抗藍光 | 綜合首選、銷量 10 萬＋ | [蝦皮](https://s.shopee.tw/1qe30nuyje) |
+| 2 | CW iPad 抗藍光保護貼 | NT$109 | 抗藍光 | 機型覆蓋最廣、銷量 20 萬＋ | [蝦皮](https://s.shopee.tw/1gKcoUvc4d) |
+| 3 | Q哥 iPad 保護貼 | NT$69 | 高清 | 預算派、銷量 10 萬＋ | [蝦皮](https://s.shopee.tw/3VmGzrodM0) |
+| 4 | CW iPad 霧面玻璃貼（電競） | NT$149 | 霧面 | 抗眩光、戶外與遊戲取向 | [蝦皮](https://s.shopee.tw/3LSqnYpGgz) |
+| 5 | 兔兔「拒絕手殘」秒貼款 | NT$278 | 秒貼 + 抗藍光 | 怕貼歪首選、附定位工具 | [蝦皮](https://s.shopee.tw/3qP7OTnMg6) |
+| 6 | 膜仕優品 超清晰無色抗藍光 | NT$289 | 無色抗藍光 | 頂規、不犧牲色彩準確度 | [蝦皮](https://s.shopee.tw/1LhmPt5t72) |
 
 ---
 
@@ -154,7 +154,7 @@ iPad 這幾年的命名混亂到不合理：iPad Air 11 吋／13 吋、iPad Pro 
 
 適合：一般日常使用、不修圖、想一次買對不想研究的人。
 
-👉 [兔兔丟了m 抗藍光玻璃貼 蝦皮選購](https://s.shopee.tw/60QuZpMLmZ)
+👉 [兔兔丟了m 抗藍光玻璃貼 蝦皮選購](https://s.shopee.tw/1qe30nuyje)
 
 ---
 
@@ -168,7 +168,7 @@ iPad 這幾年的命名混亂到不合理：iPad Air 11 吋／13 吋、iPad Pro 
 
 適合：使用較舊機型的人、家裡有多台不同世代 iPad 要一次買齊的人。
 
-👉 [CW iPad 抗藍光保護貼 蝦皮選購](https://s.shopee.tw/6AkKm8LiRa)
+👉 [CW iPad 抗藍光保護貼 蝦皮選購](https://s.shopee.tw/1gKcoUvc4d)
 
 ---
 
@@ -190,7 +190,7 @@ Q哥是蝦皮上長期專營保護貼與手機配件的旗艦商城，商品頁�
 
 適合：預算優先、老機器續命、或已經很會貼膜的人。
 
-👉 [Q哥 iPad 保護貼 蝦皮選購](https://s.shopee.tw/7VFiMaGdjy)
+👉 [Q哥 iPad 保護貼 蝦皮選購](https://s.shopee.tw/3VmGzrodM0)
 
 ---
 
@@ -212,7 +212,7 @@ Q哥是蝦皮上長期專營保護貼與手機配件的旗艦商城，商品頁�
 
 適合：常在戶外使用、被反光困擾、玩遊戲、討厭指紋的人。
 
-👉 [CW iPad 霧面玻璃貼 蝦皮選購](https://s.shopee.tw/2gASbhZ2Y6)
+👉 [CW iPad 霧面玻璃貼 蝦皮選購](https://s.shopee.tw/3LSqnYpGgz)
 
 ---
 
@@ -228,7 +228,7 @@ Q哥是蝦皮上長期專營保護貼與手機配件的旗艦商城，商品頁�
 
 適合：第一次自己貼 iPad、手不穩、貼壞過一次不想再來一次的人。
 
-👉 [兔兔「拒絕手殘」秒貼玻璃貼 蝦皮選購](https://s.shopee.tw/3VjZbEVrrL)
+👉 [兔兔「拒絕手殘」秒貼玻璃貼 蝦皮選購](https://s.shopee.tw/3qP7OTnMg6)
 
 ---
 
@@ -244,7 +244,7 @@ Q哥是蝦皮上長期專營保護貼與手機配件的旗艦商城，商品頁�
 
 適合：晚上長時間用 iPad 但同時在意色彩準確度的設計、攝影、影像工作者。
 
-👉 [膜仕優品 超清晰無色抗藍光 蝦皮選購](https://s.shopee.tw/2qTso0YPD9)
+👉 [膜仕優品 超清晰無色抗藍光 蝦皮選購](https://s.shopee.tw/1LhmPt5t72)
 
 ---
 

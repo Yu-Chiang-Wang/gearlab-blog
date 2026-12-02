@@ -26,27 +26,27 @@ itemlist:
     position: 1
     brand: "Anker"
     description: "單孔 45W、官方重量 60g"
-    url: "https://s.shopee.tw/LjyaWQFRI"
+    url: "https://s.shopee.tw/8fUN9MDR01"
   - name: "UGREEN Nexode 65W 三孔（原神聯名款）"
     position: 2
     brand: "UGREEN"
     description: "65W 三孔，一顆多機"
-    url: "https://s.shopee.tw/W3OmpPc6L"
+    url: "https://s.shopee.tw/9AQdkHBWz8"
   - name: "Anker 735 GaNPrime 65W"
     position: 3
     brand: "Anker"
     description: "65W 三孔（2C1A），單孔最大 65W"
-    url: "https://s.shopee.tw/178BuRW7G"
+    url: "https://s.shopee.tw/907DXyCAK7"
   - name: "UGREEN Nexode 140W"
     position: 4
     brand: "UGREEN"
     description: "140W 三孔，C1 單孔 140W 可餵 MacBook Pro 16 吋"
-    url: "https://s.shopee.tw/BQYODQsmJ"
+    url: "https://s.shopee.tw/9V3U8tAGJE"
   - name: "Baseus 第五代 GaN5 Pro 65W"
     position: 5
     brand: "Baseus"
     description: "65W 三孔（2C1A），預算入門"
-    url: "https://s.shopee.tw/10zfNkNi5U"
+    url: "https://s.shopee.tw/9Kk3waAteD"
 ---
 
 > 本文含蝦皮分潤連結，如您透過連結完成購買，作者將獲得分潤回饋，實際售價與一般購買相同。本文內容依品牌官方規格與公開技術資料整理。
@@ -137,7 +137,7 @@ Anker 官網規格（型號 A2692）：
 
 **不適合：** MacBook Pro，或需要一顆同時充兩台以上的情況（只有一個孔）
 
-👉 [Anker Nano 45W 蝦皮選購](https://s.shopee.tw/LjyaWQFRI)
+👉 [Anker Nano 45W 蝦皮選購](https://s.shopee.tw/8fUN9MDR01)
 
 ---
 
@@ -158,7 +158,7 @@ Anker 官網規格（型號 A2692）：
 
 **不適合：** MacBook Pro 14" 以上（建議 96W+）
 
-👉 [UGREEN Nexode 65W 三孔 蝦皮選購](https://s.shopee.tw/W3OmpPc6L)
+👉 [UGREEN Nexode 65W 三孔 蝦皮選購](https://s.shopee.tw/9AQdkHBWz8)
 
 ---
 
@@ -181,7 +181,7 @@ Anker 官網規格（型號 A2692）：
 
 **適合對象：** Apple 全家桶用戶、MacBook Air + iPad + iPhone 三機同充
 
-👉 [Anker 735 蝦皮選購](https://s.shopee.tw/178BuRW7G)
+👉 [Anker 735 蝦皮選購](https://s.shopee.tw/907DXyCAK7)
 
 ---
 
@@ -205,7 +205,7 @@ MacBook Pro 16" 原廠充電器是 140W。以下是 UGREEN 官方商店 Nexode 1
 
 **不適合：** 只用 MacBook Air 的人（140W 用不到，體積重量也大得多）
 
-👉 [UGREEN Nexode 140W 蝦皮選購](https://s.shopee.tw/BQYODQsmJ)
+👉 [UGREEN Nexode 140W 蝦皮選購](https://s.shopee.tw/9V3U8tAGJE)
 
 ---
 
@@ -229,7 +229,7 @@ MacBook Pro 16" 原廠充電器是 140W。以下是 UGREEN 官方商店 Nexode 1
 
 **適合對象：** 預算有限、想先體驗 GaN 的人；家裡備用充電器
 
-👉 [Baseus GaN5 Pro 65W 蝦皮選購](https://s.shopee.tw/10zfNkNi5U)
+👉 [Baseus GaN5 Pro 65W 蝦皮選購](https://s.shopee.tw/9Kk3waAteD)
 
 ---
 

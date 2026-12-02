@@ -156,7 +156,7 @@ USB 標準組織 USB-IF 的認證線標誌，就是把這兩個數字分開標�
 
 **蝦皮直營 Type-C to C 快充線（標示 40/60/100W）**
 
-[在蝦皮查看 Type-C to C 快充線](https://s.shopee.tw/4fuFfdBuIQ)
+[在蝦皮查看 Type-C to C 快充線](https://s.shopee.tw/3B9QbHk93Y)
 
 - 商品頁標示支援到 100W，可餵 MacBook，也能充 iPhone 15+、iPad、Android
 - 蝦皮直營出貨快、退換方便
@@ -167,7 +167,7 @@ USB 標準組織 USB-IF 的認證線標誌，就是把這兩個數字分開標�
 
 **Q哥 PD 快充傳輸線 Type-C（銷量 60 萬+）**
 
-[在蝦皮查看 Q哥 PD 快充 Type-C 線](https://s.shopee.tw/LlGVfSP5c)
+[在蝦皮查看 Q哥 PD 快充 Type-C 線](https://s.shopee.tw/30q0OykmOX)
 
 - 高銷量基本款，價格親民
 - 適合當備用線、宿舍/辦公室多備幾條
@@ -177,7 +177,7 @@ USB 標準組織 USB-IF 的認證線標誌，就是把這兩個數字分開標�
 
 **CW PD 編織快充線 Type-C（2 米）**
 
-[在蝦皮查看 CW PD 編織快充線 2米](https://s.shopee.tw/40eYsPEReE)
+[在蝦皮查看 CW PD 編織快充線 2米](https://s.shopee.tw/2qWaCflPjW)
 
 - 編織外被，耐折抗拉，主力線久用較划算
 - 2 米線長，床頭、沙發、書桌都夠用
@@ -187,7 +187,7 @@ USB 標準組織 USB-IF 的認證線標誌，就是把這兩個數字分開標�
 
 **蝦皮直營 USB-A/Type-C to iPhone 快充傳輸線**
 
-[在蝦皮查看 to iPhone 快充線](https://s.shopee.tw/3ViIHUGLf5)
+[在蝦皮查看 to iPhone 快充線](https://s.shopee.tw/2gDA0Mm34V)
 
 - iPhone 14 以前的 Lightning 接口適用
 - 搭配 PD 充電器可走快充（建議 20W 以上）
@@ -196,7 +196,7 @@ USB 標準組織 USB-IF 的認證線標誌，就是把這兩個數字分開標�
 
 **蝦皮直營 USB-A to Type-C 快充線 1-2米**
 
-[在蝦皮查看 USB-A to Type-C 線](https://s.shopee.tw/W4ghyRlkf)
+[在蝦皮查看 USB-A to Type-C 線](https://s.shopee.tw/3qP7OVhbhk)
 
 - 給家裡舊充電器、車充、行動電源的 USB-A 孔用來充 USB-C 裝置
 - 過渡期最實用的一條

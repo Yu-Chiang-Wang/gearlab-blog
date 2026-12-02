@@ -138,7 +138,7 @@ Middleton II 官方標示的電源輸入是「USB-C 5V/9V/12V/20V-3A」。四個
 3. **想知道誰比較大聲、低音誰厚，去試聽**：這是規格表答不了的問題。
 4. **確認公司貨與台灣保固**：通路比較見[全系列指南](/posts/marshall-bluetooth-speaker-guide/)的「在台灣怎麼買」。
 
-> 👉 蝦皮「Marshall 官方旗艦」現行售價：[Emberton III](https://s.shopee.tw/9fM3FJLffG)｜[Middleton II](https://s.shopee.tw/LoO89vCc6)
+> 👉 蝦皮「Marshall 官方旗艦」現行售價：[Emberton III](https://s.shopee.tw/1BOMDbJw6G)｜[Middleton II](https://s.shopee.tw/114w1IKZRF)
 
 ---
 

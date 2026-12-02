@@ -50,7 +50,7 @@ Marshall 的藍牙喇叭大概是「一看外型就認得出來」的代表：�
 | 客廳主力、想接黑膠 | **Stanmore III／Stanmore IV** | 中階款，兩代都有 RCA 輸入 |
 | 大空間、想順便當電視喇叭 | **Woburn III** | 旗艦款，有 HDMI 輸入 |
 
-> 👉 攜帶型三款在蝦皮「Marshall 官方旗艦」：[Willen II](https://s.shopee.tw/9pfTRcL2LK)｜[Emberton III](https://s.shopee.tw/9fM3FJLffG)｜[Middleton II](https://s.shopee.tw/LoO89vCc6)
+> 👉 攜帶型三款在蝦皮「Marshall 官方旗艦」：[Willen II](https://s.shopee.tw/gS5cg7ocU)｜[Emberton III](https://s.shopee.tw/qlVoz7BHX)｜[Middleton II](https://s.shopee.tw/LpFE495IS)
 
 > **2026-10 更新：** Marshall 已推出第四代的 **Acton IV** 與 **Stanmore IV**，官網目前和第三代並列販售；Woburn 仍是 III 代。兩代規格差異整理在下方[家用型段落](#acton-iv--stanmore-iv-和第三代差在哪)。
 
@@ -102,7 +102,7 @@ Marshall 藍牙喇叭其實就兩大類，先選對「線」，再挑型號：
 ![Marshall Kilburn III 攜帶型藍牙喇叭](/images/marshall/kilburn-iii-official.jpg)
 *續航 50+ 小時的 Kilburn III，用 USB-C PD 充電（圖片來源：Marshall 官方網站）*
 
-> 👉 蝦皮「Marshall 官方旗艦」看現行售價：[Willen II](https://s.shopee.tw/9pfTRcL2LK)｜[Emberton III](https://s.shopee.tw/9fM3FJLffG)｜[Middleton II](https://s.shopee.tw/LoO89vCc6)
+> 👉 蝦皮「Marshall 官方旗艦」看現行售價：[Willen II](https://s.shopee.tw/gS5cg7ocU)｜[Emberton III](https://s.shopee.tw/qlVoz7BHX)｜[Middleton II](https://s.shopee.tw/LpFE495IS)
 
 ---
 
@@ -209,7 +209,7 @@ Marshall 選購其實就兩個問題：**「會不會離開插座？」** 決定
 
 型號和售價會隨改版變動，出手前建議先到官網確認現行版本，再比對通路售價：
 
-> 🛒 蝦皮「Marshall 官方旗艦」：[Willen II](https://s.shopee.tw/9pfTRcL2LK)｜[Emberton III](https://s.shopee.tw/9fM3FJLffG)｜[Middleton II](https://s.shopee.tw/LoO89vCc6)
+> 🛒 蝦皮「Marshall 官方旗艦」：[Willen II](https://s.shopee.tw/gS5cg7ocU)｜[Emberton III](https://s.shopee.tw/qlVoz7BHX)｜[Middleton II](https://s.shopee.tw/LpFE495IS)
 
 ---
 

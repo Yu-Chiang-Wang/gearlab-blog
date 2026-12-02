@@ -27,32 +27,32 @@ itemlist:
     position: 1
     brand: "PingGO"
     description: "綜合首選，磁吸與直貼兩種版本可選，NT$98 起"
-    url: "https://s.shopee.tw/20uloTbZuQ"
+    url: "https://s.shopee.tw/5AuUywGf5F"
   - name: "JEHD 速繪類紙膜（磁吸可拆式・肯特紙）"
     position: 2
     brand: "JEHD"
     description: "繪圖派首選，專營繪師客群的肯特紙磁吸款"
-    url: "https://s.shopee.tw/80ByxVEjje"
+    url: "https://s.shopee.tw/4fyEO1IZ6A"
   - name: "九圓科技 2026 iPad 類紙膜（磁吸式）"
     position: 3
     brand: "九圓科技"
     description: "預算派，磁吸可拆式最低門檻，NT$78"
-    url: "https://s.shopee.tw/8KopM7DT3g"
+    url: "https://s.shopee.tw/4qHeaKHvlD"
   - name: "CW 日本類紙膜 肯特紙"
     position: 4
     brand: "CW"
     description: "直貼肯特紙，銷量 5 萬＋的長銷款"
-    url: "https://s.shopee.tw/8V8FYQCpij"
+    url: "https://s.shopee.tw/4LLNzPJpm8"
   - name: "eiP iPad 書寫類紙膜"
     position: 5
     brand: "eiP"
     description: "台灣 iPad 週邊品牌，機型對應標示最清楚"
-    url: "https://s.shopee.tw/AKZtjn5r0G"
+    url: "https://s.shopee.tw/4VeoBiJCRB"
   - name: "eiP iPad 類紙膜 日本奈米 2 膜（抗藍光）"
     position: 6
     brand: "eiP"
     description: "頂規款，類紙手感＋抗藍光二合一"
-    url: "https://s.shopee.tw/9KhMXx9f22"
+    url: "https://s.shopee.tw/30q0OxYjyb"
 ---
 
 > 本文含蝦皮分潤連結，如您透過連結完成購買，作者將獲得分潤回饋，實際售價與一般購買相同。榜單依「使用情境對應」「蝦皮商品頁標示」「累積銷量」綜合排列，售價為近期觀察值，請點連結確認最新報價。
@@ -126,14 +126,14 @@ iPad 的螢幕是一整片玻璃，筆尖在上面幾乎沒有阻力——這就
 
 | # | 商品 | 蝦皮售價（近期觀察） | 貼法 | 一句話特色 | 連結 |
 |---|---|---|---|---|---|
-| 1 | PingGO 日本 iPad 類紙膜 | NT$98 起 | 磁吸可拆／貼合可選 | 綜合首選、銷量 20 萬＋ | [蝦皮](https://s.shopee.tw/20uloTbZuQ) |
-| 2 | JEHD 速繪類紙膜 | NT$200 | 磁吸可拆 | 繪圖派首選、肯特紙 | [蝦皮](https://s.shopee.tw/80ByxVEjje) |
-| 3 | 九圓科技 2026 類紙膜 | NT$78 | 磁吸式 | 預算派、最低門檻試水溫 | [蝦皮](https://s.shopee.tw/8KopM7DT3g) |
-| 4 | CW 日本類紙膜 肯特紙 | NT$129 | 直貼 | 直貼肯特紙、銷量 5 萬＋ | [蝦皮](https://s.shopee.tw/8V8FYQCpij) |
-| 5 | eiP iPad 書寫類紙膜 | NT$199 | 依商品頁選項 | 台灣品牌、機型標示清楚 | [蝦皮](https://s.shopee.tw/AKZtjn5r0G) |
-| 6 | eiP 日本奈米 2 膜（抗藍光） | NT$790 | 依商品頁選項 | 頂規、類紙＋抗藍光二合一 | [蝦皮](https://s.shopee.tw/9KhMXx9f22) |
+| 1 | PingGO 日本 iPad 類紙膜 | NT$98 起 | 磁吸可拆／貼合可選 | 綜合首選、銷量 20 萬＋ | [蝦皮](https://s.shopee.tw/5AuUywGf5F) |
+| 2 | JEHD 速繪類紙膜 | NT$200 | 磁吸可拆 | 繪圖派首選、肯特紙 | [蝦皮](https://s.shopee.tw/4fyEO1IZ6A) |
+| 3 | 九圓科技 2026 類紙膜 | NT$78 | 磁吸式 | 預算派、最低門檻試水溫 | [蝦皮](https://s.shopee.tw/4qHeaKHvlD) |
+| 4 | CW 日本類紙膜 肯特紙 | NT$129 | 直貼 | 直貼肯特紙、銷量 5 萬＋ | [蝦皮](https://s.shopee.tw/4LLNzPJpm8) |
+| 5 | eiP iPad 書寫類紙膜 | NT$199 | 依商品頁選項 | 台灣品牌、機型標示清楚 | [蝦皮](https://s.shopee.tw/4VeoBiJCRB) |
+| 6 | eiP 日本奈米 2 膜（抗藍光） | NT$790 | 依商品頁選項 | 頂規、類紙＋抗藍光二合一 | [蝦皮](https://s.shopee.tw/30q0OxYjyb) |
 
-> 番外加碼（耗材）：[珞小希 觸控筆尖套 2B／2H](https://s.shopee.tw/8AVP9oE6Oh)（NT$149）與 [PingGO Apple Pencil 原廠筆尖單枚拆賣](https://s.shopee.tw/5fo4BDNcTQ)（NT$189）。
+> 番外加碼（耗材）：[珞小希 觸控筆尖套 2B／2H](https://s.shopee.tw/2qWaCeZNJa)（NT$149）與 [PingGO Apple Pencil 原廠筆尖單枚拆賣](https://s.shopee.tw/2gDA0La0eZ)（NT$189）。
 
 ---
 
@@ -151,7 +151,7 @@ iPad 的螢幕是一整片玻璃，筆尖在上面幾乎沒有阻力——這就
 
 適合：第一次買類紙膜、以做筆記為主、想先低成本試水溫的人。
 
-👉 [PingGO 日本 iPad 類紙膜 蝦皮選購](https://s.shopee.tw/20uloTbZuQ)
+👉 [PingGO 日本 iPad 類紙膜 蝦皮選購](https://s.shopee.tw/5AuUywGf5F)
 
 ---
 
@@ -165,7 +165,7 @@ iPad 的螢幕是一整片玻璃，筆尖在上面幾乎沒有阻力——這就
 
 適合：主力用途是繪圖、需要高阻力肯特紙、又希望不畫圖時能拆下來的人。
 
-👉 [JEHD 速繪類紙膜 蝦皮選購](https://s.shopee.tw/80ByxVEjje)
+👉 [JEHD 速繪類紙膜 蝦皮選購](https://s.shopee.tw/4fyEO1IZ6A)
 
 ---
 
@@ -181,7 +181,7 @@ NT$78 買到磁吸可拆式，這是這份清單裡進場門檻最低的一款�
 
 適合：預算有限的學生、只是偶爾手寫、想先試水溫的人。
 
-👉 [九圓科技 2026 iPad 類紙膜 蝦皮選購](https://s.shopee.tw/8KopM7DT3g)
+👉 [九圓科技 2026 iPad 類紙膜 蝦皮選購](https://s.shopee.tw/4qHeaKHvlD)
 
 ---
 
@@ -195,7 +195,7 @@ NT$78 買到磁吸可拆式，這是這份清單裡進場門檻最低的一款�
 
 適合：iPad 專門用來手寫／繪圖、追求最薄貼合、或使用較舊機型的人。
 
-👉 [CW 日本類紙膜 肯特紙 蝦皮選購](https://s.shopee.tw/8V8FYQCpij)
+👉 [CW 日本類紙膜 肯特紙 蝦皮選購](https://s.shopee.tw/4LLNzPJpm8)
 
 ---
 
@@ -209,7 +209,7 @@ eiP 是專做 iPad 週邊的台灣品牌（鍵盤、觸控筆、類紙膜、網�
 
 適合：不確定自己 iPad 是哪一代、希望機型標示明確、偏好台灣品牌售後的人。
 
-👉 [eiP iPad 書寫類紙膜 蝦皮選購](https://s.shopee.tw/AKZtjn5r0G)
+👉 [eiP iPad 書寫類紙膜 蝦皮選購](https://s.shopee.tw/4VeoBiJCRB)
 
 ---
 
@@ -225,7 +225,7 @@ NT$790，這份清單裡最貴的一款，價差近 10 倍，所以要講清楚�
 
 適合：重度 iPad 工作者、已確認喜歡類紙手感、想一次把抗藍光一起解決、預算充足的人。
 
-👉 [eiP 日本奈米 2 膜 蝦皮選購](https://s.shopee.tw/9KhMXx9f22)
+👉 [eiP 日本奈米 2 膜 蝦皮選購](https://s.shopee.tw/30q0OxYjyb)
 
 ---
 
@@ -235,7 +235,7 @@ ESR 書寫類紙膜是可拆卸設計、價位約 NT$500–700，在 [iPad 必�
 
 放在這裡當對照組的用意是給你一個**價位中段的參考點**：ESR 是配件大廠，品項齊全、退換相對好處理；可拆卸設計讓你不寫字的時候能拿下來、恢復高清畫質。它不是這份清單裡最便宜或最專業的，適合想要大廠售後、又不想花到旗艦價的人。
 
-👉 [ESR 書寫類紙膜 蝦皮選購](https://s.shopee.tw/4VZZ2i2iqC)
+👉 [ESR 書寫類紙膜 蝦皮選購](https://s.shopee.tw/3qP7OUVZHo)
 
 ---
 
@@ -245,11 +245,11 @@ ESR 書寫類紙膜是可拆卸設計、價位約 NT$500–700，在 [iPad 必�
 
 **1. 加筆尖套（保護筆尖，犧牲一點手感）**
 
-[珞小希 觸控筆尖套](https://s.shopee.tw/8AVP9oE6Oh)（NT$149，銷量 3 萬＋）提供 2B 與 2H 兩種阻尼選項，適用 Apple Pencil 與 Pencil Pro。2B 較軟、阻力大，2H 較硬、滑順——**這其實是另一個調整書寫手感的旋鈕**：如果你的類紙膜阻力太大，配 2H 筆尖套可以中和一點。
+[珞小希 觸控筆尖套](https://s.shopee.tw/2qWaCeZNJa)（NT$149，銷量 3 萬＋）提供 2B 與 2H 兩種阻尼選項，適用 Apple Pencil 與 Pencil Pro。2B 較軟、阻力大，2H 較硬、滑順——**這其實是另一個調整書寫手感的旋鈕**：如果你的類紙膜阻力太大，配 2H 筆尖套可以中和一點。
 
 **2. 直接備替換筆尖**
 
-[PingGO Apple Pencil 原廠筆尖單枚拆賣](https://s.shopee.tw/5fo4BDNcTQ)（NT$189，銷量 1 萬＋）適用 Pencil Pro／1 代／2 代／USB-C。單枚拆賣的好處是不用為了換一顆筆尖買一整組。
+[PingGO Apple Pencil 原廠筆尖單枚拆賣](https://s.shopee.tw/2gDA0La0eZ)（NT$189，銷量 1 萬＋）適用 Pencil Pro／1 代／2 代／USB-C。單枚拆賣的好處是不用為了換一顆筆尖買一整組。
 
 重度書寫的人建議兩樣都備一點，把「筆尖磨平了但懶得買」造成的手感劣化擋掉。
 

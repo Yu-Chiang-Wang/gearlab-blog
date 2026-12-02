@@ -72,7 +72,7 @@ iPad 螢幕大、玻璃脆，沒殼就是裸奔，宿舍書桌上一個沒放好
 
 入門最穩的選擇是 **ESR 巧拼系列保護套**，輕薄、有支架，ESR 官方旗艦店標價 NT$800 起（2026-11-12 查，依機型與款式而異），是輕薄支架款的入門選擇：
 
-[在蝦皮 ESR 官方旗艦店查看巧拼系列保護套](https://s.shopee.tw/3LSKOCgPY1)
+[在蝦皮 ESR 官方旗艦店查看巧拼系列保護套](https://s.shopee.tw/2Vtjo2r8vd)
 
 想看更多角度、更耐摔或更進階的款式（磁吸支架、防摔、可升降），完整比較在這篇：[iPad Air 11" 保護殼推薦](/posts/ipad-air-case-2026/)。
 
@@ -89,11 +89,11 @@ iPad 螢幕大、玻璃脆，沒殼就是裸奔，宿舍書桌上一個沒放好
 
 宿舍/通勤族最實用的是 **Anker 735 GaNPrime 65W 三孔**，一顆充三機：
 
-[在蝦皮查看 Anker 735 65W 三孔充電器](https://s.shopee.tw/178BuRW7G)
+[在蝦皮查看 Anker 735 65W 三孔充電器](https://s.shopee.tw/20xTD7t2wY)
 
 預算更緊的話 **Baseus 65W 三孔** 是入門首選：
 
-[在蝦皮查看 Baseus 65W 三孔充電器](https://s.shopee.tw/10zfNkNi5U)
+[在蝦皮查看 Baseus 65W 三孔充電器](https://s.shopee.tw/2BGtPQsPbb)
 
 不確定要選幾瓦、幾孔，或想搞懂 GaN 到底是什麼，先看這兩篇打底：[GaN 充電器是什麼？](/posts/what-is-gan-charger/)、[GaN 充電器推薦（完整選購）](/posts/best-gan-charger-2026/)。如果你是 **MacBook + iPad 雙機學生**，充電器怎麼搭最省，這篇講得更細：[MacBook 充電器推薦](/posts/best-macbook-charger-2026/)。
 
@@ -105,7 +105,7 @@ iPad 螢幕大、玻璃脆，沒殼就是裸奔，宿舍書桌上一個沒放好
 
 學生入門不必一步到位買原廠巧控鍵盤（動輒 NT$7,000+）。**羅技 K380 藍牙鍵盤** 是最務實的起點：NT$1,000–1,400、能同時連 iPad＋手機＋電腦三台切換、電池可用兩年免充電。
 
-[在蝦皮查看 羅技 K380 藍牙鍵盤](https://s.shopee.tw/4Awie63zWA)
+[在蝦皮查看 羅技 K380 藍牙鍵盤](https://s.shopee.tw/30q0OxpEum)
 
 K380 的限制是沒有觸控板。如果你想要「一體式鍵盤殼＋觸控板」把 iPad 當筆電用，或在猶豫要不要上原廠巧控鍵盤，看這兩篇再決定：[iPad 鍵盤推薦](/posts/ipad-keyboard-2026/)、[iPad 巧控鍵盤值得買嗎？4 條替代路徑](/posts/ipad-magic-keyboard-alternatives/)。
 
@@ -117,7 +117,7 @@ K380 的限制是沒有觸控板。如果你想要「一體式鍵盤殼＋觸控
 
 關鍵配件是**類紙膜**——它在螢幕上增加阻力，讓觸控筆書寫更穩、更像在紙上寫，對理工科抄公式、設計系畫草圖特別有感。**ESR 類紙膜** 是 CP 值代表，可拆卸設計讓你不寫字時還能取下恢復高清畫質：
 
-[在蝦皮查看 ESR 書寫類紙膜](https://s.shopee.tw/4VZZ2i2iqC)
+[在蝦皮查看 ESR 書寫類紙膜](https://s.shopee.tw/3B9QbGobZp)
 
 觸控筆與類紙膜的完整選購（含 Apple Pencil 相容性速查、副廠筆比較），整理在配件總覽文：[iPad 必備配件完整指南](/posts/best-ipad-accessories-2026/)。
 

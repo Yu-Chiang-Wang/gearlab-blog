@@ -158,7 +158,7 @@ Magic Keyboard 是按機型出版本的，每次 iPad Pro / Air 改世代，磁�
 
 **最適合：** iPad Air / Pro 用戶，想要觸控板但又覺得 Magic Keyboard 太貴。
 
-👉 [Logitech Combo Touch iPad Pro 13" 蝦皮選購](https://s.shopee.tw/40dIRn4cr9)
+👉 [Logitech Combo Touch iPad Pro 13" 蝦皮選購](https://s.shopee.tw/1COpRN3xt)
 
 ### 路徑 C：K380 + 一個有支架的保護殼（NT$1,500–2,500 整組）
 
@@ -175,12 +175,12 @@ Magic Keyboard 是按機型出版本的，每次 iPad Pro / Air 改世代，磁�
 
 **最適合：** 不確定 iPad 會用多久、需要跨多台設備、預算敏感、純文字輸入為主的人。
 
-👉 [Logitech K380 蝦皮選購](https://s.shopee.tw/4Awie63zWA)
+👉 [Logitech K380 蝦皮選購](https://s.shopee.tw/W8fQML9x0)
 
 **支架保護殼怎麼配**（這條路徑的另一半，別漏掉）：K380 本身沒有支撐功能，所以保護殼一定要選**帶支架**的款，否則 iPad 只能平躺在桌上打字，脖子撐不過半小時。兩個方向：
 
-- 預算優先：[ESR 巧拼系列保護套（蝦皮 ESR 官方旗艦店）](https://s.shopee.tw/3LSKOCgPY1)，官方旗艦店標價 NT$800 起（2026-11-12 查），折疊式支架、輕薄
-- 角度優先：[TORRAS 支點保護殼（蝦皮）](https://s.shopee.tw/4fszF125VD)，近期觀察 NT$800–1,200，磁吸支點可無段調整角度
+- 預算優先：[ESR 巧拼系列保護套（蝦皮 ESR 官方旗艦店）](https://s.shopee.tw/LpFE3LnHz)，官方旗艦店標價 NT$800 起（2026-11-12 查），折疊式支架、輕薄
+- 角度優先：[TORRAS 支點保護殼（蝦皮）](https://s.shopee.tw/2BGtPQEoZM)，近期觀察 NT$800–1,200，磁吸支點可無段調整角度
 
 → 想看完整比較（含防摔、升降雙用等其他款）：[iPad Air 11" 保護殼推薦](/posts/ipad-air-case-2026/)
 

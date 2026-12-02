@@ -39,7 +39,7 @@ Willen II 是 Marshall 在 2024 年 8 月和 Emberton III 一起發表的新一�
 | 手上已有一代 Willen（或 Emberton II、Middleton 一代），想加一台串聯 | **Willen 一代** | Stack 模式只有 Emberton II、Middleton 一代、Willen 一代支援；Willen II 不在名單裡 |
 | 想要未來的 Auracast 分享 | **Willen II** | 官方標示 Bluetooth 5.3 LE、「LE Audio-ready」；一代是藍牙 5.1，官方未標示 LE Audio |
 
-> 👉 [蝦皮「Marshall 官方旗艦」：Willen II 現行售價](https://s.shopee.tw/9pfTRcL2LK)（一代查證時已停售）
+> 👉 [蝦皮「Marshall 官方旗艦」：Willen II 現行售價](https://s.shopee.tw/6q2iy12DHy)（一代查證時已停售）
 
 ## 兩代規格逐項對照
 
@@ -120,7 +120,7 @@ Willen II 的官方說法是「Bluetooth LE Audio-ready」，未來可以透過 
 
 下單前認明兩件事：商品頁有「公司貨／台灣保固」字樣、開立統一發票。舊款一代特別容易遇到平行輸入，保固通常只有店保。
 
-> 👉 [蝦皮「Marshall 官方旗艦」：Willen II](https://s.shopee.tw/9pfTRcL2LK)
+> 👉 [蝦皮「Marshall 官方旗艦」：Willen II](https://s.shopee.tw/6q2iy12DHy)
 
 ## 還沒決定要不要買 Willen 這個尺寸？
 

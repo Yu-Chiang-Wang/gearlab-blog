@@ -27,32 +27,32 @@ itemlist:
     position: 1
     brand: "C&C"
     description: "通勤隨身救急，直插免帶線、體積最小"
-    url: "https://s.shopee.tw/1qb8rkMPNJ"
+    url: "https://s.shopee.tw/3qP7OVQhCP"
   - name: "iWALK MAGO 自帶線磁吸行動電源"
     position: 2
     brand: "iWALK"
     description: "iPhone MagSafe 用戶，磁吸貼上就充"
-    url: "https://s.shopee.tw/AAGGn3qgTH"
+    url: "https://s.shopee.tw/3LSqnaSbDK"
   - name: "Freeman 全固態行動電源（台灣製造）"
     position: 3
     brand: "Freeman"
     description: "安全優先、出國送禮，全固態電芯"
-    url: "https://s.shopee.tw/1BLS4WOwj7"
+    url: "https://s.shopee.tw/3VmGztRxsN"
   - name: "ANKER MagGo Qi2 10000mAh 30W 磁吸"
     position: 4
     brand: "Anker"
     description: "認品牌無腦買，售後與保固最完整"
-    url: "https://s.shopee.tw/2LXPSfKVMS"
+    url: "https://s.shopee.tw/1gKcoWYwb2"
   - name: "Q-Link 30000mAh 66W 磁吸自帶線"
     position: 5
     brand: "Q-Link"
     description: "大容量多天出遊，66W 也能救筆電"
-    url: "https://s.shopee.tw/AUt7BfpPnJ"
+    url: "https://s.shopee.tw/1qe30pYJG5"
   - name: "威剛 ADATA C100 10000mAh 20W（蝦皮直營）"
     position: 6
     brand: "ADATA 威剛"
     description: "新手穩定盤，蝦皮直營退換無腦"
-    url: "https://s.shopee.tw/2VqpeyJs1V"
+    url: "https://s.shopee.tw/5fqlZsSea0"
 ---
 
 > 本文含蝦皮分潤連結，如您透過連結完成購買，作者將獲得分潤回饋，實際售價與一般購買相同。榜單依照 CP 值、安全標示與台灣在地購買便利性綜合排列。
@@ -124,12 +124,12 @@ itemlist:
 
 | # | 產品 | 蝦皮售價 | 容量 | 亮點 | 連結 |
 |---|---|---|---|---|---|
-| 1 | C&C 加長版口袋行動電源 直插式 | NT$299 | 5,000mAh | 直插免帶線、體積最小、銷量破 5 萬 | [蝦皮](https://s.shopee.tw/1qb8rkMPNJ) |
-| 2 | iWALK MAGO 自帶線磁吸 | NT$1,190 | 依商品頁 | MagSafe 磁吸＋自帶線，30W 快充 | [蝦皮](https://s.shopee.tw/AAGGn3qgTH) |
-| 3 | Freeman 全固態（台灣製造） | NT$1,300 | 依商品頁 | 全固態電芯、標示可上飛機 | [蝦皮](https://s.shopee.tw/1BLS4WOwj7) |
-| 4 | ANKER MagGo Qi2 10000 30W | NT$1,990 | 10,000mAh | ANKER 授權直營、品牌保固 | [蝦皮](https://s.shopee.tw/2LXPSfKVMS) |
-| 5 | Q-Link 30000 66W 磁吸自帶線 | NT$769 | 30,000mAh | 大容量、66W 也能救筆電 | [蝦皮](https://s.shopee.tw/AUt7BfpPnJ) |
-| 6 | 威剛 ADATA C100 10000 20W | NT$479 | 10,000mAh | 蝦皮直營、大廠、退換無腦 | [蝦皮](https://s.shopee.tw/2VqpeyJs1V) |
+| 1 | C&C 加長版口袋行動電源 直插式 | NT$299 | 5,000mAh | 直插免帶線、體積最小、銷量破 5 萬 | [蝦皮](https://s.shopee.tw/3qP7OVQhCP) |
+| 2 | iWALK MAGO 自帶線磁吸 | NT$1,190 | 依商品頁 | MagSafe 磁吸＋自帶線，30W 快充 | [蝦皮](https://s.shopee.tw/3LSqnaSbDK) |
+| 3 | Freeman 全固態（台灣製造） | NT$1,300 | 依商品頁 | 全固態電芯、標示可上飛機 | [蝦皮](https://s.shopee.tw/3VmGztRxsN) |
+| 4 | ANKER MagGo Qi2 10000 30W | NT$1,990 | 10,000mAh | ANKER 授權直營、品牌保固 | [蝦皮](https://s.shopee.tw/1gKcoWYwb2) |
+| 5 | Q-Link 30000 66W 磁吸自帶線 | NT$769 | 30,000mAh | 大容量、66W 也能救筆電 | [蝦皮](https://s.shopee.tw/1qe30pYJG5) |
+| 6 | 威剛 ADATA C100 10000 20W | NT$479 | 10,000mAh | 蝦皮直營、大廠、退換無腦 | [蝦皮](https://s.shopee.tw/5fqlZsSea0) |
 
 > 售價為近期蝦皮觀察區間，實際以商品頁即時價為準；容量與規格一律以商品頁與機身標示為準。
 
@@ -147,7 +147,7 @@ itemlist:
 
 適合：通勤族、只想在手機沒電時撐一下的人、想放一顆在包包不佔空間的備用電。
 
-👉 [C&C 口袋行動電源 蝦皮選購](https://s.shopee.tw/1qb8rkMPNJ)
+👉 [C&C 口袋行動電源 蝦皮選購](https://s.shopee.tw/3qP7OVQhCP)
 
 ---
 
@@ -159,7 +159,7 @@ iPhone 12 之後的機型如果沒用過磁吸行動電源，蠻推薦試試看�
 
 適合：iPhone 12 以後的用戶、想擺脫充電線、可以接受無線效率換便利的人。
 
-👉 [iWALK MAGO 磁吸行動電源 蝦皮選購](https://s.shopee.tw/AAGGn3qgTH)
+👉 [iWALK MAGO 磁吸行動電源 蝦皮選購](https://s.shopee.tw/3LSqnaSbDK)
 
 ---
 
@@ -173,7 +173,7 @@ iPhone 12 之後的機型如果沒用過磁吸行動電源，蠻推薦試試看�
 
 適合：安全優先、常出國、想買來送禮或給長輩用、願意為固態電芯多花預算的人。
 
-👉 [Freeman 全固態行動電源 蝦皮選購](https://s.shopee.tw/1BLS4WOwj7)
+👉 [Freeman 全固態行動電源 蝦皮選購](https://s.shopee.tw/3VmGztRxsN)
 
 ---
 
@@ -185,7 +185,7 @@ iPhone 12 之後的機型如果沒用過磁吸行動電源，蠻推薦試試看�
 
 適合：懶得比規格、認品牌、重視保固與售後的人；預算足夠、想要一步到位的 iPhone 用戶。
 
-👉 [ANKER MagGo 磁吸行動電源 蝦皮選購](https://s.shopee.tw/2LXPSfKVMS)
+👉 [ANKER MagGo 磁吸行動電源 蝦皮選購](https://s.shopee.tw/1gKcoWYwb2)
 
 ---
 
@@ -197,7 +197,7 @@ iPhone 12 之後的機型如果沒用過磁吸行動電源，蠻推薦試試看�
 
 適合：多天旅行、需要大容量、也想偶爾充筆電、而且上機前願意確認 Wh 標示的人。
 
-👉 [Q-Link 30000mAh 行動電源 蝦皮選購](https://s.shopee.tw/AUt7BfpPnJ)
+👉 [Q-Link 30000mAh 行動電源 蝦皮選購](https://s.shopee.tw/1qe30pYJG5)
 
 ---
 
@@ -209,7 +209,7 @@ iPhone 12 之後的機型如果沒用過磁吸行動電源，蠻推薦試試看�
 
 適合：第一次買行動電源、怕買到雜牌、重視退換貨方便更勝於花俏功能的人。
 
-👉 [威剛 C100 行動電源 蝦皮選購](https://s.shopee.tw/2VqpeyJs1V)
+👉 [威剛 C100 行動電源 蝦皮選購](https://s.shopee.tw/5fqlZsSea0)
 
 ---
 

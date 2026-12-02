@@ -240,8 +240,8 @@ Apple 也寫明：如果其中一部裝置需要更多電力，就把另一部�
 
 或者直接看推薦榜裡兩款最好入手的入門選擇：
 
-- 👉 **[Anker Nano 45W 單孔（蝦皮）](https://s.shopee.tw/LjyaWQFRI)**——輕旅行首選，體積最小、只充一台就夠的人適用
-- 👉 **[Baseus GaN 65W 雙孔（蝦皮）](https://s.shopee.tw/10zfNkNi5U)**——預算首選，想一次充筆電 + 手機的入門解
+- 👉 **[Anker Nano 45W 單孔（蝦皮）](https://s.shopee.tw/9pgKXXPmfo)**——輕旅行首選，體積最小、只充一台就夠的人適用
+- 👉 **[Baseus GaN 65W 雙孔（蝦皮）](https://s.shopee.tw/9fMuLEQQ0n)**——預算首選，想一次充筆電 + 手機的入門解
 
 （皆為分潤連結，購買後作者會獲得小額回饋；價格與規格以賣場標示為準）
 

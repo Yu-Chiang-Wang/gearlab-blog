@@ -18,7 +18,7 @@ itemlist:
     position: 1
     brand: "Anker"
     description: "MacBook Air 通勤首選，單孔輕巧"
-    url: "https://s.shopee.tw/LjyaWQFRI"
+    url: "https://s.shopee.tw/3LSqnYbWFJ"
   - name: "綠聯 UGREEN 65W CD275（2C1A PD 版）"
     position: 2
     brand: "UGREEN"
@@ -27,17 +27,17 @@ itemlist:
     position: 3
     brand: "Anker"
     description: "三機同行，出差過夜備援"
-    url: "https://s.shopee.tw/178BuRW7G"
+    url: "https://s.shopee.tw/3qP7OTZcEQ"
   - name: "UGREEN Nexode 140W"
     position: 4
     brand: "UGREEN"
     description: "MacBook Pro 14\"/16\" 全速首選"
-    url: "https://s.shopee.tw/BQYODQsmJ"
+    url: "https://s.shopee.tw/3g5hCAaFZP"
   - name: "Baseus 第五代 GaN5 Pro 65W"
     position: 5
     brand: "Baseus"
     description: "預算入門，65W 三孔（2C1A）"
-    url: "https://s.shopee.tw/10zfNkNi5U"
+    url: "https://s.shopee.tw/1W1CcBiUy0"
 faq:
   - q: "MacBook 充電器在台灣哪裡買比較划算？"
     a: "蝦皮、momo、PChome 都有品牌官方賣場，平時價差不大，差別主要在檔期券；大檔期疊品牌券通常是低點。認明官方賣場與 BSMI 公司貨比省小錢重要。"
@@ -124,7 +124,7 @@ faq:
 
 **適合誰：** 以通勤、單台筆電為主的 MBA 用戶。注意 Apple 官方標示 MBA 要用 **70W 以上**的 USB PD 電源才會「快速充電」，45W 是比原廠 30W 快，但不會觸發快速充電。
 
-👉 [Anker Nano 45W 蝦皮選購](https://s.shopee.tw/LjyaWQFRI)
+👉 [Anker Nano 45W 蝦皮選購](https://s.shopee.tw/3LSqnYbWFJ)
 
 ---
 
@@ -197,7 +197,7 @@ Anker 官方支援頁列出的分配：
 
 **適合誰：** 通勤族不需要這款；過夜出差、要同時充筆電＋平板＋手機的人比較用得到。（本款未經作者實機使用。）
 
-👉 [Anker 735 蝦皮選購](https://s.shopee.tw/178BuRW7G)
+👉 [Anker 735 蝦皮選購](https://s.shopee.tw/3qP7OTZcEQ)
 
 ---
 
@@ -220,7 +220,7 @@ MBP 16" 原廠充電器規格就是 140W，這款 UGREEN Nexode 140W 三孔款�
 
 **建議：** MBA 用戶不需要這顆（太重），，MBP 14"/16" 用戶請直接上這顆（一勞永逸）。
 
-👉 [UGREEN Nexode 140W 蝦皮選購](https://s.shopee.tw/BQYODQsmJ)
+👉 [UGREEN Nexode 140W 蝦皮選購](https://s.shopee.tw/3g5hCAaFZP)
 
 ---
 
@@ -238,7 +238,7 @@ MBP 16" 原廠充電器規格就是 140W，這款 UGREEN Nexode 140W 三孔款�
 
 **適合誰：** 想先用較低預算試試 GaN、以單孔或雙孔為主的人。（本款未經作者實機使用。）
 
-👉 [Baseus GaN5 Pro 65W 蝦皮選購](https://s.shopee.tw/10zfNkNi5U)
+👉 [Baseus GaN5 Pro 65W 蝦皮選購](https://s.shopee.tw/1W1CcBiUy0)
 
 ---
 

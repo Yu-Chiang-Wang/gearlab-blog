@@ -15,32 +15,32 @@ itemlist:
     position: 1
     brand: "RENAISSER"
     description: "台灣製造、BSMI 認證，提筆即用，筆記派首選"
-    url: "https://s.shopee.tw/7VF3WdSIwn"
+    url: "https://s.shopee.tw/70M9AFOUtA"
   - name: "eiP Pencil 2 觸控筆"
     position: 2
     brand: "eiP"
     description: "台灣品牌，全磁吸收納，支援 2024 後新機型"
-    url: "https://s.shopee.tw/5q7nUMXUE8"
+    url: "https://s.shopee.tw/7AfZMYNrYD"
   - name: "NovaPlus Pencil A5／A6／A8"
     position: 3
     brand: "NovaPlus"
     description: "台灣設計製造，雙模式充電，旗艦 A8 Pro 有實體橡皮擦"
-    url: "https://s.shopee.tw/2LWxN8lyQJ"
+    url: "https://s.shopee.tw/6fjIldPlZ8"
   - name: "ArtizonPen Utrla 2 代"
     position: 4
     brand: "ArtizonPen"
     description: "平價量販款，防誤觸，銷量破萬"
-    url: "https://s.shopee.tw/1qagmDnsR8"
+    url: "https://s.shopee.tw/6q2ixwP8EB"
   - name: "PixelPaws 全能筆"
     position: 5
     brand: "PixelPaws"
     description: "平價量販款，銷量破萬"
-    url: "https://s.shopee.tw/4qEILjcSLU"
+    url: "https://s.shopee.tw/6L6SN1R2F6"
   - name: "DTAudio 聆翔 iPad 專用觸控筆"
     position: 6
     brand: "DTAudio"
     description: "蝦皮直營最低價位，試水溫用"
-    url: "https://s.shopee.tw/2g9nlkkhk9"
+    url: "https://s.shopee.tw/gS5ceYTJB"
 faq:
   - q: "Apple Pencil 平替筆可以畫圖嗎？"
     a: "可以畫，但畫不出壓力感應的粗細變化。Apple 沒有把壓力感應介面開放給第三方，所有副廠筆都沒有真正的壓感，只能靠傾斜感應做出類似陰影的效果。純筆記、劃重點、簽名、上網課寫板書，副廠筆完全夠用；如果你用 Procreate 靠筆壓控制線條粗細，只有原廠 Apple Pencil Pro 或第二代能做到。"
@@ -121,13 +121,13 @@ Apple **沒有把壓力感應的介面開放給第三方廠商**，所以市面�
 
 | # | 品名 | 售價 | 適合誰 | 連結 |
 |---|---|---|---|---|
-| 1 | 🇹🇼 RENAISSER 瑞納瑟 A2 | NT$664 | 筆記派，要保固 | [蝦皮](https://s.shopee.tw/7VF3WdSIwn) |
-| 2 | 🇹🇼 eiP 觸控筆 Pencil 2 | NT$1,190 | 2024 後新機型 | [蝦皮](https://s.shopee.tw/5q7nUMXUE8) |
-| 3 | 🇹🇼 NovaPlus A5／A6／A8 | NT$980 | 要進階功能 | [蝦皮](https://s.shopee.tw/2LWxN8lyQJ) |
-| 4 | ArtizonPen Utrla 2 代 | NT$269 | 預算派 | [蝦皮](https://s.shopee.tw/1qagmDnsR8) |
-| 5 | PixelPaws 全能筆 | NT$279 | 預算派 | [蝦皮](https://s.shopee.tw/4qEILjcSLU) |
-| 6 | DTAudio 聆翔 | NT$148 | 試水溫 | [蝦皮](https://s.shopee.tw/2g9nlkkhk9) |
-| — | Apple Pencil 原廠（對照） | NT$2,688 起 | 繪圖派，要真筆壓 | [蝦皮](https://s.shopee.tw/3B64MfinjG) |
+| 1 | 🇹🇼 RENAISSER 瑞納瑟 A2 | NT$664 | 筆記派，要保固 | [蝦皮](https://s.shopee.tw/70M9AFOUtA) |
+| 2 | 🇹🇼 eiP 觸控筆 Pencil 2 | NT$1,190 | 2024 後新機型 | [蝦皮](https://s.shopee.tw/7AfZMYNrYD) |
+| 3 | 🇹🇼 NovaPlus A5／A6／A8 | NT$980 | 要進階功能 | [蝦皮](https://s.shopee.tw/6fjIldPlZ8) |
+| 4 | ArtizonPen Utrla 2 代 | NT$269 | 預算派 | [蝦皮](https://s.shopee.tw/6q2ixwP8EB) |
+| 5 | PixelPaws 全能筆 | NT$279 | 預算派 | [蝦皮](https://s.shopee.tw/6L6SN1R2F6) |
+| 6 | DTAudio 聆翔 | NT$148 | 試水溫 | [蝦皮](https://s.shopee.tw/gS5ceYTJB) |
+| — | Apple Pencil 原廠（對照） | NT$2,688 起 | 繪圖派，要真筆壓 | [蝦皮](https://s.shopee.tw/1BOMDZWZII) |
 
 ---
 
@@ -149,7 +149,7 @@ Apple **沒有把壓力感應的介面開放給第三方廠商**，所以市面�
 
 **注意**：相容清單以 2024 年前機型為主，新款 iPad Air M2／M3 或 Pro M4 用戶請先在商品頁確認。
 
-👉 [RENAISSER 瑞納瑟 A2（蝦皮）](https://s.shopee.tw/7VF3WdSIwn)
+👉 [RENAISSER 瑞納瑟 A2（蝦皮）](https://s.shopee.tw/70M9AFOUtA)
 
 ### No.2 新機型首選：eiP Pencil 2 觸控筆
 
@@ -167,7 +167,7 @@ Apple **沒有把壓力感應的介面開放給第三方廠商**，所以市面�
 
 **注意**：此連結指向的是**明確標示 Pencil 2 的賣場**（商品頁列出 iPad 10／11、Air 4–7、M3／M4／M5）。eiP 另有 Pencil X 等型號，支援機型與價格不同，**下單前仍請以商品頁標示為準**。
 
-👉 [eiP Pencil 2 觸控筆 蝦皮選購](https://s.shopee.tw/5q7nUMXUE8)
+👉 [eiP Pencil 2 觸控筆 蝦皮選購](https://s.shopee.tw/7AfZMYNrYD)
 
 ### No.3 功能進階：NovaPlus Pencil A5／A6／A8
 
@@ -183,7 +183,7 @@ NovaPlus 的旗艦款 A8 Pro 在官方頁面標示的特色，是這個價位帶
 
 **注意兩件事**：①官方明確標示 **2024 年以後發表的 iPad 不支援磁吸充電**；②蝦皮這個賣場是 A5／A6／A8 系列任選，上述進階功能屬**旗艦款 A8 Pro**，下單前請確認選到的是哪一款——官網 A8 Pro 定價與蝦皮系列款不同。
 
-👉 [NovaPlus Pencil A5／A6／A8（蝦皮直營）](https://s.shopee.tw/2LWxN8lyQJ)
+👉 [NovaPlus Pencil A5／A6／A8（蝦皮直營）](https://s.shopee.tw/6fjIldPlZ8)
 
 ### No.4／No.5 預算派：ArtizonPen Utrla 2 代、PixelPaws 全能筆
 
@@ -195,7 +195,7 @@ NovaPlus 的旗艦款 A8 Pro 在官方頁面標示的特色，是這個價位帶
 
 **建議**：下單前把商品頁的相容機型清單、是否磁吸充電、保固說明三項看過一遍，並保留賣場對話紀錄。
 
-👉 [ArtizonPen Utrla 2 代（蝦皮）](https://s.shopee.tw/1qagmDnsR8)　｜　👉 [PixelPaws 全能筆（蝦皮）](https://s.shopee.tw/4qEILjcSLU)
+👉 [ArtizonPen Utrla 2 代（蝦皮）](https://s.shopee.tw/6q2ixwP8EB)　｜　👉 [PixelPaws 全能筆（蝦皮）](https://s.shopee.tw/6L6SN1R2F6)
 
 ### No.6 最低門檻：DTAudio 聆翔
 
@@ -205,7 +205,7 @@ NT$148，蝦皮直營出貨，商品頁標示為主動式電容筆、具防誤�
 
 **適合誰**：純粹想試試看手寫筆這件事適不適合自己，預算壓到最低。
 
-👉 [DTAudio 聆翔 iPad 專用觸控筆（蝦皮直營）](https://s.shopee.tw/2g9nlkkhk9)
+👉 [DTAudio 聆翔 iPad 專用觸控筆（蝦皮直營）](https://s.shopee.tw/gS5ceYTJB)
 
 ---
 
@@ -223,7 +223,7 @@ NT$148，蝦皮直營出貨，商品頁標示為主動式電容筆、具防誤�
 
 換句話說：**原廠 USB-C 款的定位其實跟副廠平替重疊**，只是多了 Apple 的品質與保固。純筆記需求下，它的價格優勢並不明顯。
 
-👉 [Apple Pencil Pro／USB-C（蝦皮直營）](https://s.shopee.tw/3B64MfinjG)
+👉 [Apple Pencil Pro／USB-C（蝦皮直營）](https://s.shopee.tw/1BOMDZWZII)
 
 ---
 

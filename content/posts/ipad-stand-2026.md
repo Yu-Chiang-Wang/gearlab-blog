@@ -16,7 +16,7 @@ itemlist:
     position: 1
     brand: "MOFT"
     description: "磁吸隱形支架，官方規格：直立 25°／40°／60°、橫放 30°／40°／60°，支架本體 157 g，需在平板背面貼上附贈的磁吸貼片（不可重複黏貼）"
-    url: "https://s.shopee.tw/70Gy6Ypvy0"
+    url: "https://s.shopee.tw/1COpRxI9L"
 faq:
   - q: "iPad 磁吸支架要貼東西在 iPad 背面嗎？"
     a: "以 MOFT Snap 平板支架為例，MOFT 官方說明會附一張 Snap Tablet Sticker 磁吸貼片，貼在平板背面讓支架吸附，官方標示這張貼片不可重新定位（Not repositionable），貼之前要先決定位置。支架本體 157 g，連同貼片 185.9 g。"
@@ -101,7 +101,7 @@ faq:
 
 （「—」為本文未查證的欄位。）
 
-[在蝦皮查看 MOFT Snap 隱形磁吸平板支架（9.7–13 吋）](https://s.shopee.tw/70Gy6Ypvy0)
+[在蝦皮查看 MOFT Snap 隱形磁吸平板支架（9.7–13 吋）](https://s.shopee.tw/1COpRxI9L)
 
 這張表要注意的地方：
 

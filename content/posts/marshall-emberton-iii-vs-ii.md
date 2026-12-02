@@ -43,7 +43,7 @@ Emberton III 在 2024 年上市，但 Emberton II 沒有跟著消失——官網
 
 一句話版本：**價差不到 15% 就直上 III，超過 25% 才輪到 II 有討論空間。**
 
-> 👉 [蝦皮「Marshall 官方旗艦」：Emberton III 現行售價](https://s.shopee.tw/9fM3FJLffG)（Emberton II 該賣場查證時未上架）
+> 👉 [蝦皮「Marshall 官方旗艦」：Emberton III 現行售價](https://s.shopee.tw/W8fQNCqk5)（Emberton II 該賣場查證時未上架）
 
 ## 兩代規格逐項對照
 
@@ -107,7 +107,7 @@ Auracast 是藍牙的廣播分享機制，可以讓一個音源同時播給多�
 
 **3. 折扣是不是真的夠深。** 用比例算，不要被絕對金額迷惑。以美國官網定價當錨點，兩代的原始價差大約 11%。如果你看到的 II 只便宜 10%、15%，那其實是在用接近新款的價格買舊款——這種時候直上 III 幾乎沒有懸念。
 
-> 👉 [比價用：蝦皮「Marshall 官方旗艦」Emberton III 現行售價](https://s.shopee.tw/9fM3FJLffG)
+> 👉 [比價用：蝦皮「Marshall 官方旗艦」Emberton III 現行售價](https://s.shopee.tw/W8fQNCqk5)
 
 ## 我的判斷：用價差比例決定，不用型號決定
 
@@ -141,7 +141,7 @@ Willen II 更小更輕、Middleton II 更大聲、Kilburn III 已經接近半個
 
 **最後提醒一次**：本文所有規格取自 Marshall 官方頁面，查證日期 2026-09-04。Marshall 改版與調價的頻率都不低，**下單前請以官網現行商品頁為準**。
 
-> 🛒 [蝦皮「Marshall 官方旗艦」：Emberton III](https://s.shopee.tw/9fM3FJLffG)
+> 🛒 [蝦皮「Marshall 官方旗艦」：Emberton III](https://s.shopee.tw/W8fQNCqk5)
 
 ## 更新紀錄
 

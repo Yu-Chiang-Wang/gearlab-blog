@@ -28,22 +28,22 @@ itemlist:
     position: 2
     brand: "UGREEN"
     description: "高瓦全能款，MacBook Pro 14/16 吋用戶首選"
-    url: "https://s.shopee.tw/BQYODQsmJ"
+    url: "https://s.shopee.tw/5AuUyxH5BR"
   - name: "Anker 735 GaN Prime 65W（三孔 2C1A）"
     position: 3
     brand: "Anker"
     description: "經典三孔配置，出差過夜三機同行備援"
-    url: "https://s.shopee.tw/178BuRW7G"
+    url: "https://s.shopee.tw/4fyEO2IzCM"
   - name: "UGREEN Nexode 65W（雙孔 2C）"
     position: 4
     brand: "UGREEN"
     description: "MacBook Air 精簡雙孔選擇，體積比原廠小三成"
-    url: "https://s.shopee.tw/W3OmpPc6L"
+    url: "https://s.shopee.tw/4qHeaLILrP"
   - name: "GIGASTONE 130W/100W 四孔充電器"
     position: 5
     brand: "GIGASTONE"
     description: "全文孔數最多，適合家庭共用充電站情境"
-    url: "https://s.shopee.tw/19dXqMnOA"
+    url: "https://s.shopee.tw/4LLNzQKFsK"
 ---
 
 > 本文含蝦皮分潤連結，如您透過連結完成購買，作者將獲得分潤回饋，實際售價與一般購買相同。售價為近期觀察值，請點連結確認最新報價。
@@ -125,10 +125,10 @@ itemlist:
 | # | 商品 | 孔數配置 | 蝦皮售價（近期觀察） | 一句話特色 | 連結 |
 |---|---|---|---|---|---|
 | — | 綠聯 CD275 | 三孔 2C1A | 目前無分潤連結 | 作者實測案例、非導購 | — |
-| 1 | UGREEN Nexode 140W | 三孔 2C1A | 依蝦皮即時價 | MacBook Pro 高瓦全能 | [蝦皮](https://s.shopee.tw/BQYODQsmJ) |
-| 2 | Anker 735 GaN Prime 65W | 三孔 2C1A | NT$1,100–1,400 | 出差三機同行備援 | [蝦皮](https://s.shopee.tw/178BuRW7G) |
-| 3 | UGREEN Nexode 65W | 雙孔 2C | NT$900–1,200 | MacBook Air 精簡雙孔 | [蝦皮](https://s.shopee.tw/W3OmpPc6L) |
-| 4 | GIGASTONE 130W/100W | 四孔 | NT$999 | 孔數最多，家庭共用站 | [蝦皮](https://s.shopee.tw/19dXqMnOA) |
+| 1 | UGREEN Nexode 140W | 三孔 2C1A | 依蝦皮即時價 | MacBook Pro 高瓦全能 | [蝦皮](https://s.shopee.tw/5AuUyxH5BR) |
+| 2 | Anker 735 GaN Prime 65W | 三孔 2C1A | NT$1,100–1,400 | 出差三機同行備援 | [蝦皮](https://s.shopee.tw/4fyEO2IzCM) |
+| 3 | UGREEN Nexode 65W | 雙孔 2C | NT$900–1,200 | MacBook Air 精簡雙孔 | [蝦皮](https://s.shopee.tw/4qHeaLILrP) |
+| 4 | GIGASTONE 130W/100W | 四孔 | NT$999 | 孔數最多，家庭共用站 | [蝦皮](https://s.shopee.tw/4LLNzQKFsK) |
 
 ---
 
@@ -140,7 +140,7 @@ itemlist:
 
 **適合對象：** MacBook Pro 14"/16" 為主力、需要三機（筆電＋iPad＋iPhone）同時同充的用戶。
 
-👉 [UGREEN Nexode 140W 蝦皮選購](https://s.shopee.tw/BQYODQsmJ)
+👉 [UGREEN Nexode 140W 蝦皮選購](https://s.shopee.tw/5AuUyxH5BR)
 
 ---
 
@@ -154,7 +154,7 @@ itemlist:
 
 **適合對象：** Apple 全家桶用戶、偶爾需要三機同充但不是天天發生的人。
 
-👉 [Anker 735 蝦皮選購](https://s.shopee.tw/178BuRW7G)
+👉 [Anker 735 蝦皮選購](https://s.shopee.tw/4fyEO2IzCM)
 
 ---
 
@@ -168,7 +168,7 @@ itemlist:
 
 **適合對象：** MacBook Air 用戶、日常只需要同時充一支手機、不需要 USB-A 孔。
 
-👉 [UGREEN Nexode 65W 蝦皮選購](https://s.shopee.tw/W3OmpPc6L)
+👉 [UGREEN Nexode 65W 蝦皮選購](https://s.shopee.tw/4qHeaLILrP)
 
 ---
 
@@ -182,7 +182,7 @@ itemlist:
 
 **適合對象：** 需要同時服務 3–4 台裝置、對單孔速度要求不是最高優先的家用共享情境。
 
-👉 [GIGASTONE 130W/100W 蝦皮選購](https://s.shopee.tw/19dXqMnOA)
+👉 [GIGASTONE 130W/100W 蝦皮選購](https://s.shopee.tw/4LLNzQKFsK)
 
 ---
 

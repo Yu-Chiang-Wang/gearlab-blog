@@ -143,6 +143,6 @@ Apple 台灣官網目前同時販售 4 款：Apple Pencil（USB-C）NT$2,690、A
 ## 下一步
 
 - 🖊️ **想省錢、不追求原廠功能** → [Apple Pencil 平替推薦 2026：6 款依需求分流](/posts/apple-pencil-alternatives-2026/)（含壓力感應、磁吸充電兩大踩雷點）
-- 📱 **原廠 Pencil Pro／USB-C 蝦皮選購（兩款任選）** → [查看賣場](https://s.shopee.tw/3B64MfinjG)
+- 📱 **原廠 Pencil Pro／USB-C 蝦皮選購（兩款任選）** → [查看賣場](https://s.shopee.tw/9pgKXPxC9H)
 - ⌨️ **鍵盤也還沒選** → [iPad 鍵盤推薦 2026](/posts/ipad-keyboard-2026/)
 - 🎒 **想看完整入門配件清單** → [iPad 必備配件推薦 2026](/posts/best-ipad-accessories-2026/)

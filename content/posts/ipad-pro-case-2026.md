@@ -21,17 +21,17 @@ itemlist:
     position: 2
     brand: "ESR"
     description: "預算款輕薄支架殼，ESR 官方旗艦店商品標題列 iPad Pro 11／13（2024–2026）"
-    url: "https://s.shopee.tw/3LSKOCgPY1"
+    url: "https://s.shopee.tw/2BGtPQfLmV"
   - name: "Spigen Ultra Hybrid Pro"
     position: 3
     brand: "Spigen"
     description: "透明背蓋＋防摔邊框，蝦皮規格選單有 iPad Pro M4／M5 選項"
-    url: "https://s.shopee.tw/6fe7hwrCdy"
+    url: "https://s.shopee.tw/1gKcoVhFnQ"
   - name: "Logitech Combo Touch（iPad Pro 13 吋 M4／M5）"
     position: 4
     brand: "Logitech"
     description: "可拆式觸控板鍵盤保護套，商品名標示 iPad Pro 13 吋 M4／M5"
-    url: "https://s.shopee.tw/40dIRn4cr9"
+    url: "https://s.shopee.tw/1qe30ogcST"
 faq:
   - q: "舊的 iPad Pro 11 吋保護殼可以給 M4／M5 用嗎？"
     a: "不行。依 Apple 官方技術規格，iPad Pro 11 吋（M4／M5）是 249.7 × 177.5 × 5.3 公釐，舊款 iPad Pro 11 吋（第 4 代）是 247.6 × 178.5 × 5.9 公釐，高度、寬度、厚度都不同，舊殼套不進去或會鬆脫。M4 和 M5 之間尺寸相同，Apple 的聰穎雙面夾也同時標示相容兩代。"
@@ -89,9 +89,9 @@ faq:
 | 用途 | 款型 | 參考價 | 相容標示（依商品名／官方） | 連結 |
 |---|---|---|---|---|
 | 確定相容、要原廠 | Apple 聰穎雙面夾 | 11 吋 NT$2,590／13 吋 NT$3,290（Apple 官網） | 官方標示 Pro M5 與 M4 | [Apple 官網](https://www.apple.com/tw/shop/ipad/accessories/cases-protection) |
-| 預算低、要支架 | ESR 巧拼系列保護套 | NT$800 起（ESR 官方旗艦店，2026-11-12 查）| 商品標題列 Pro 11／13（2024–2026），下單前在規格選單確認 | [蝦皮](https://s.shopee.tw/3LSKOCgPY1) |
-| 透明、重視防摔 | Spigen Ultra Hybrid Pro | NT$1,690 | 規格選單有 Pro M4／M5 | [蝦皮](https://s.shopee.tw/6fe7hwrCdy) |
-| 當筆電用、要觸控板 | Logitech Combo Touch | NT$3,990（蝦皮，2026-09-28 查）| iPad Pro 13 吋 M4／M5 | [蝦皮](https://s.shopee.tw/40dIRn4cr9) |
+| 預算低、要支架 | ESR 巧拼系列保護套 | NT$800 起（ESR 官方旗艦店，2026-11-12 查）| 商品標題列 Pro 11／13（2024–2026），下單前在規格選單確認 | [蝦皮](https://s.shopee.tw/2BGtPQfLmV) |
+| 透明、重視防摔 | Spigen Ultra Hybrid Pro | NT$1,690 | 規格選單有 Pro M4／M5 | [蝦皮](https://s.shopee.tw/1gKcoVhFnQ) |
+| 當筆電用、要觸控板 | Logitech Combo Touch | NT$3,990（蝦皮，2026-09-28 查）| iPad Pro 13 吋 M4／M5 | [蝦皮](https://s.shopee.tw/1qe30ogcST) |
 
 ### 原廠：Apple 聰穎雙面夾
 
@@ -105,7 +105,7 @@ faq:
 - 透明背蓋＋支架結構，是站上 [iPad Air 保護殼推薦](/posts/ipad-air-case-2026/) 的預算款同系列
 - ⚠️ 選單裡同時有 iPad Air 與舊款 Pro 的選項，**對照第一節的尺寸表選 Pro M4／M5 那一項**
 
-[在蝦皮 ESR 官方旗艦店查看巧拼系列](https://s.shopee.tw/3LSKOCgPY1)
+[在蝦皮 ESR 官方旗艦店查看巧拼系列](https://s.shopee.tw/2BGtPQfLmV)
 
 ### 透明防摔：Spigen Ultra Hybrid Pro
 
@@ -113,18 +113,18 @@ faq:
 - 蝦皮商品頁的規格選單有 **iPad Pro（M4／M5）** 選項（2026-09-28 查）
 - ⚠️ 商品名同時寫 Air 11／Pro 11，選單裡新舊機型並列，**對照第一節的尺寸表選 Pro M4／M5 那一項**
 
-[在蝦皮查看 Spigen Ultra Hybrid Pro](https://s.shopee.tw/6fe7hwrCdy)
+[在蝦皮查看 Spigen Ultra Hybrid Pro](https://s.shopee.tw/1gKcoVhFnQ)
 
 ### 鍵盤保護套：Logitech Combo Touch
 
 - 商品名標示 **iPad Pro 13 吋（M4／M5）**，可拆式鍵盤＋觸控板，連同機身背面一起保護
 - 11 吋版本與其他鍵盤選擇（含 Apple 巧控鍵盤）的相容表，見 [iPad 鍵盤推薦 2026](/posts/ipad-keyboard-2026/)
 
-[在蝦皮查看 Logitech Combo Touch](https://s.shopee.tw/40dIRn4cr9)
+[在蝦皮查看 Logitech Combo Touch](https://s.shopee.tw/1qe30ogcST)
 
 ### 番外：已經有殼，只想加支架
 
-MOFT Snap 磁吸平板支架商品名標示 9.7–13 吋平板適用，貼在殼背面使用，可以搭配透明殼。[在蝦皮查看 MOFT Snap](https://s.shopee.tw/70Gy6Ypvy0)
+MOFT Snap 磁吸平板支架商品名標示 9.7–13 吋平板適用，貼在殼背面使用，可以搭配透明殼。[在蝦皮查看 MOFT Snap](https://s.shopee.tw/1LhmPtiWTO)
 
 ---
 

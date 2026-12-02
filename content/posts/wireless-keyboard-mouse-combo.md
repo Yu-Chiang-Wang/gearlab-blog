@@ -15,32 +15,32 @@ itemlist:
     position: 1
     brand: "Logitech"
     description: "設計／多裝置首選，Mac／iPad 友善、靜音圓潤鍵帽"
-    url: "https://s.shopee.tw/5fmTRfjFWR"
+    url: "https://s.shopee.tw/W8fQO79VI"
   - name: "Logitech MK470 Slim 無線鍵鼠組"
     position: 2
     brand: "Logitech"
     description: "纖薄現代，桌面整潔取向"
-    url: "https://s.shopee.tw/6VLaRCg4pW"
+    url: "https://s.shopee.tw/LpFE57mqH"
   - name: "Logitech MK295 Silent 靜音無線鍵鼠組"
     position: 3
     brand: "Logitech"
     description: "靜音熱銷款，辦公室/共用空間首選"
-    url: "https://s.shopee.tw/8AToQGZjRc"
+    url: "https://s.shopee.tw/BVp1m8QBG"
   - name: "Logitech MK235 無線鍵鼠組"
     position: 4
     brand: "Logitech"
     description: "預算入門首選，耐用通用"
-    url: "https://s.shopee.tw/7VE7d2cGnY"
+    url: "https://s.shopee.tw/1COpT93WF"
   - name: "Logitech K580 + M650 無線靜音鍵鼠組（Bolt）"
     position: 5
     brand: "Logitech"
     description: "多工進階，雙裝置切換＋靜音點擊"
-    url: "https://s.shopee.tw/9fIcD1U1Pq"
+    url: "https://s.shopee.tw/1BOMDc4c9U"
   - name: "10 吋輕薄藍牙鍵盤滑鼠組（iOS／安卓／Windows 通用）"
     position: 6
     brand: "其他"
     description: "平板輕薄預算款，三系統相容"
-    url: "https://s.shopee.tw/7pqy1eb07e"
+    url: "https://s.shopee.tw/4B1xn7zJP9"
 faq:
   - q: "無線鍵盤滑鼠組在台灣買，公司貨怎麼認？"
     a: "看兩個地方：商品頁有沒有標示台灣公司貨／台灣保固，以及機身或包裝上有沒有 NCC「CCA」開頭的審驗合格標籤。羅技官方賣場（蝦皮、momo、PChome）與燦坤、全國電子等實體通路賣的都是公司貨；平輸品保固通常只有店保。"
@@ -76,12 +76,12 @@ faq:
 
 | # | 商品 | 近期觀察價 | 連線方式 | 一句話特色 | 連結 |
 |---|---|---|---|---|---|
-| 1 | Logitech Pebble 2 Combo（K380S+M350S） | NT$1,490 起 | 藍牙 / 雙模 | 美型、多裝置、Mac/iPad 友善 | [蝦皮](https://s.shopee.tw/5fmTRfjFWR) |
-| 2 | Logitech MK470 Slim | NT$1,490 | 2.4G | 纖薄、桌面整潔 | [蝦皮](https://s.shopee.tw/6VLaRCg4pW) |
-| 3 | Logitech MK295 Silent | NT$829 起 | 2.4G | 靜音熱銷（銷量破萬）| [蝦皮](https://s.shopee.tw/8AToQGZjRc) |
-| 4 | Logitech MK235 | NT$639 | 2.4G | 預算入門、耐用 | [蝦皮](https://s.shopee.tw/7VE7d2cGnY) |
-| 5 | Logitech K580 + M650（Bolt） | NT$2,399 | 藍牙 / Bolt | 多工切換 + 靜音 | [蝦皮](https://s.shopee.tw/9fIcD1U1Pq) |
-| 6 | 10 吋輕薄藍牙鍵鼠組（三系統） | NT$489 | 藍牙 | 平板/輕薄預算款 | [蝦皮](https://s.shopee.tw/7pqy1eb07e) |
+| 1 | Logitech Pebble 2 Combo（K380S+M350S） | NT$1,490 起 | 藍牙 / 雙模 | 美型、多裝置、Mac/iPad 友善 | [蝦皮](https://s.shopee.tw/W8fQO79VI) |
+| 2 | Logitech MK470 Slim | NT$1,490 | 2.4G | 纖薄、桌面整潔 | [蝦皮](https://s.shopee.tw/LpFE57mqH) |
+| 3 | Logitech MK295 Silent | NT$829 起 | 2.4G | 靜音熱銷（銷量破萬）| [蝦皮](https://s.shopee.tw/BVp1m8QBG) |
+| 4 | Logitech MK235 | NT$639 | 2.4G | 預算入門、耐用 | [蝦皮](https://s.shopee.tw/1COpT93WF) |
+| 5 | Logitech K580 + M650（Bolt） | NT$2,399 | 藍牙 / Bolt | 多工切換 + 靜音 | [蝦皮](https://s.shopee.tw/1BOMDc4c9U) |
+| 6 | 10 吋輕薄藍牙鍵鼠組（三系統） | NT$489 | 藍牙 | 平板/輕薄預算款 | [蝦皮](https://s.shopee.tw/4B1xn7zJP9) |
 
 > 售價為 2026-06-18 觀察值，蝦皮折扣浮動大，請點連結確認當下報價。
 
@@ -125,7 +125,7 @@ faq:
 
 **適合：MacBook／iPad 用戶、想要一套美型鍵鼠切換電腦／平板／手機**
 
-[在蝦皮查看 Logitech Pebble 2 Combo](https://s.shopee.tw/5fmTRfjFWR)
+[在蝦皮查看 Logitech Pebble 2 Combo](https://s.shopee.tw/W8fQO79VI)
 
 Pebble 2 Combo 把 K380S 鍵盤與 M350S 滑鼠配成一套，主打外觀與多裝置：
 
@@ -146,7 +146,7 @@ Pebble 2 Combo 把 K380S 鍵盤與 M350S 滑鼠配成一套，主打外觀與多
 
 **適合：桌面要乾淨俐落、預算中段的用戶**
 
-[在蝦皮查看 Logitech MK470 Slim](https://s.shopee.tw/6VLaRCg4pW)
+[在蝦皮查看 Logitech MK470 Slim](https://s.shopee.tw/LpFE57mqH)
 
 MK470 主打「薄」。鍵盤低背高、滑鼠輕薄，整套放在桌上視覺很整潔。
 
@@ -164,7 +164,7 @@ MK470 主打「薄」。鍵盤低背高、滑鼠輕薄，整套放在桌上視�
 
 **適合：辦公室、共用空間、想要安靜又不想花太多的人**
 
-[在蝦皮查看 Logitech MK295 Silent](https://s.shopee.tw/8AToQGZjRc)
+[在蝦皮查看 Logitech MK295 Silent](https://s.shopee.tw/BVp1m8QBG)
 
 MK295 是這個價位帶的長銷靜音款（蝦皮銷量破萬，社會證明充足）。
 
@@ -183,7 +183,7 @@ MK295 是這個價位帶的長銷靜音款（蝦皮銷量破萬，社會證明�
 
 **適合：第一套無線鍵鼠、家用備援、長輩電腦**
 
-[在蝦皮查看 Logitech MK235](https://s.shopee.tw/7VE7d2cGnY)
+[在蝦皮查看 Logitech MK235](https://s.shopee.tw/1COpT93WF)
 
 MK235 是「不踩雷的入門答案」。羅技品質 + 親民價，銷量同樣破萬。
 
@@ -201,7 +201,7 @@ MK235 是「不踩雷的入門答案」。羅技品質 + 親民價，銷量同�
 
 **適合：同時用兩台電腦、重視安靜與切換效率的進階用戶**
 
-[在蝦皮查看 Logitech K580 + M650 Bolt 組](https://s.shopee.tw/9fIcD1U1Pq)
+[在蝦皮查看 Logitech K580 + M650 Bolt 組](https://s.shopee.tw/1BOMDc4c9U)
 
 這組把「多工 + 靜音」拉到上位：
 
@@ -220,7 +220,7 @@ MK235 是「不踩雷的入門答案」。羅技品質 + 親民價，銷量同�
 
 **適合：要配平板、追求輕薄與低價、不在意品牌的人**
 
-[在蝦皮查看 10 吋輕薄藍牙鍵鼠組](https://s.shopee.tw/7pqy1eb07e)
+[在蝦皮查看 10 吋輕薄藍牙鍵鼠組](https://s.shopee.tw/4B1xn7zJP9)
 
 不是大廠款，但對「平板 + 輕薄 + 預算」這個需求是務實選項：
 
