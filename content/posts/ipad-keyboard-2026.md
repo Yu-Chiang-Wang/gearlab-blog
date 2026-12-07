@@ -1,7 +1,7 @@
 ---
 title: "iPad 鍵盤推薦 2026：從入門到旗艦，4 款依使用場景對號入座"
 date: 2026-05-12T22:00:00+08:00
-lastmod: 2026-09-28T12:00:00+08:00
+lastmod: 2026-12-07T12:00:00+08:00
 draft: false
 description: "iPad 鍵盤怎麼選？從 Logitech K380 入門款到 Combo Touch、Apple 巧控鍵盤，附官方相容表：iPad Air M4／M3／M2、Air 4/5、iPad A16／第 10 代、iPad Pro M5／M4、iPad mini 各能用哪款，直接對號入座。"
 tags: ["iPad鍵盤", "iPad配件", "Logitech", "巧控鍵盤", "iPad推薦"]
@@ -49,9 +49,9 @@ faq:
 
 ---
 
-> **實測說明：** 本文所有款型（**Logitech K380**、**Combo Touch**、**Folio Touch**、**Keys-To-Go 2** 與 **Apple 巧控鍵盤**）**皆未經作者實機驗證**，內容依品牌官方規格、相容資訊與公開資料整理。
+> **實測說明：** 本文所有款型（**Logitech K380**、**Combo Touch**、**Folio Touch**、**Flip Folio**、**Keys-To-Go 2** 與 **Apple 巧控鍵盤**）**皆未經作者實機驗證**，內容依品牌官方規格、相容資訊與公開資料整理。
 >
-> **資料來源：** 相容機型與售價以 [Apple 台灣 iPad 鍵盤頁](https://www.apple.com/tw/ipad-keyboards/)、[Apple 台灣線上商店](https://www.apple.com/tw/shop/ipad/accessories/keyboards) 與 [羅技台灣 iPad 鍵盤頁](https://www.logitech.com/zh-tw/shop/c/ipad-keyboards) 為準，最後查證 2026-09-28。
+> **資料來源：** 相容機型與售價以 [Apple 台灣 iPad 鍵盤頁](https://www.apple.com/tw/ipad-keyboards/)、[Apple 台灣線上商店](https://www.apple.com/tw/shop/ipad/accessories/keyboards) 與 [羅技台灣 iPad 鍵盤頁](https://www.logitech.com/zh-tw/shop/c/ipad-keyboards) 為準，最後查證 2026-12-07。
 
 ---
 
@@ -182,9 +182,10 @@ Magic Keyboard 是 Apple 官方的 iPad Pro / iPad Air 專屬磁吸鍵盤，也�
 | Logitech K380 | ✗ | ✗ | 通用藍牙 | ~423g | 依通路浮動（本站建檔時蝦皮約 NT$1,000–1,400）|
 | Logitech Folio Touch | ✓ | ✓ | iPad Air 11 吋（M2–M4）、Air 4／5 | 依型號 | 依通路浮動 |
 | Logitech Combo Touch | ✓ | ✓ | 分 iPad／iPad Air／iPad Pro 三個版本（見下方相容表）| 依型號 | Apple 官網代售 NT$5,090（iPad A16）／NT$6,790（Air M4 11 吋）／NT$7,790（Pro M5 11 吋）|
+| Logitech Flip Folio | 官網未列 | ✓（鍵盤可拆）| iPad Pro 11／13 吋（M4、M5）、iPad Air 11／13 吋（M2–M4）；11 吋版另含 Air 第 5 代 | 依型號 | Apple 官網代售 NT$5,790（11 吋）／NT$6,290（13 吋）|
 | Apple 巧控鍵盤 | ✓ | 部分 | iPad Air（M2–M4、Air 4／5）／iPad Pro（M4、M5）| 依型號 | NT$9,490–11,690（Apple 官網）|
 
-> 售價為 2026-09-28 Apple 台灣官網標價；蝦皮、momo 等通路常有折扣，下單前以商品頁即時價為準。
+> 售價為 2026-12-07 Apple 台灣官網標價（與 09-28 相同，Flip Folio 為本次新增）；蝦皮、momo 等通路常有折扣，下單前以商品頁即時價為準。
 
 ---
 
@@ -196,26 +197,27 @@ Magic Keyboard 是 Apple 官方的 iPad Pro / iPad Air 專屬磁吸鍵盤，也�
 
 **Q2：你的 iPad 型號是？**
 - iPad Pro（M4／M5）／ iPad Air（M2／M3／M4）→ **Logitech Combo Touch** 對應版本（或 Apple 巧控鍵盤）
+- iPad Pro／Air、不需要觸控板但想要鍵盤能拆下來 → **Logitech Flip Folio**（見下方機型一節）
 - iPad Air 4／5 → **Logitech Folio Touch**（或 Apple 適用於 iPad Air 的巧控鍵盤）
 - iPad（A16／第 10 代）→ **Logitech Combo Touch for iPad**（或 Apple 巧控鍵盤雙面夾）
 - iPad mini → 沒有原廠鍵盤，選**藍牙鍵盤**（見下方機型一節）
 
 **Q3：你的預算上限？**
 - NT$1,500 以內 → K380 這類藍牙鍵盤
-- NT$5,000–8,000 → Combo Touch（依機型，見下方相容表）
+- NT$5,000–8,000 → Combo Touch 或 Flip Folio（依機型，見下方相容表）
 - 不設限 → Apple 巧控鍵盤（NT$8,790 起）
 
 ---
 
 ## 依 iPad 機型選鍵盤：官方相容表（Air M4／M3／M2、A16、Pro M5、mini）
 
-上面的決策樹能篩掉大半選項，這裡直接按機型對照。**磁吸與一體式鍵盤都分機型、分尺寸**，下表整理自 Apple 與羅技台灣官網的相容資訊（2026-09-28 查證），下單前仍建議再對一次商品頁的型號。
+上面的決策樹能篩掉大半選項，這裡直接按機型對照。**磁吸與一體式鍵盤都分機型、分尺寸**，下表整理自 Apple 與羅技台灣官網的相容資訊（2026-12-07 再查證），下單前仍建議再對一次商品頁的型號。
 
 | 你的 iPad | Apple 原廠 | 羅技一體式（有觸控板）| 不需要觸控板 |
 |---|---|---|---|
-| iPad Pro 11／13 吋（M4、M5）| 適用於 iPad Pro 的巧控鍵盤 | Combo Touch for iPad Pro | K380 等藍牙鍵盤 |
-| iPad Air 11／13 吋（M2、M3、M4）| 適用於 iPad Air 的巧控鍵盤 | Combo Touch for iPad Air；11 吋另可選 Folio Touch | K380 等藍牙鍵盤 |
-| iPad Air 第 4、5 代 | 適用於 iPad Air 的巧控鍵盤 | Folio Touch（Air 4／5）；Combo Touch for iPad Air（官網列 Air 5）| K380 等藍牙鍵盤 |
+| iPad Pro 11／13 吋（M4、M5）| 適用於 iPad Pro 的巧控鍵盤 | Combo Touch for iPad Pro | Flip Folio（可拆式鍵盤保護殼）或 K380 等藍牙鍵盤 |
+| iPad Air 11／13 吋（M2、M3、M4）| 適用於 iPad Air 的巧控鍵盤 | Combo Touch for iPad Air；11 吋另可選 Folio Touch | Flip Folio 或 K380 等藍牙鍵盤 |
+| iPad Air 第 4、5 代 | 適用於 iPad Air 的巧控鍵盤 | Folio Touch（Air 4／5）；Combo Touch for iPad Air（官網列 Air 5）| Flip Folio 11 吋版（官網列 Air 第 5 代）或 K380 |
 | iPad（A16）、iPad 第 10 代 | 巧控鍵盤雙面夾 | Combo Touch for iPad | Slim Folio for iPad（無觸控板保護殼）或 K380 |
 | iPad mini（A17 Pro 等）| 無原廠鍵盤 | 無 | 藍牙鍵盤：K380、Keys-To-Go 2 |
 
@@ -243,6 +245,24 @@ Air 4（2020）與 Air 5（2022，M1）的選項比想像中多：Apple 官網�
 ### iPad Pro（M4／M5）鍵盤推薦
 
 **Combo Touch for iPad Pro**（Apple 官網代售 11 吋 NT$7,790）或 **Apple 適用於 iPad Pro 的巧控鍵盤**（11 吋 NT$9,890、13 吋 NT$11,690）二選一，兩者官方相容清單都含 M4 與 M5。注意 Pro 12.9 吋（第 5、6 代）與 Pro 13 吋（M4 之後）的版本不通用。
+
+### 不需要觸控板、想要鍵盤能拆下來：Logitech Flip Folio（iPad Pro／Air）
+
+羅技台灣官網 iPad 鍵盤頁目前多了一款 **Flip Folio for iPad Pro and iPad Air**，官網定位是「可拆卸多裝置鍵盤」，Apple 台灣官網也有代售。依兩邊官網（2026-12-07 查）整理：
+
+| 項目 | 官方資訊 |
+|---|---|
+| 相容機型（11 吋版）| iPad Pro 11 吋（M4、M5）、iPad Air 11 吋（M2、M3、M4）、iPad Air（第 5 代）|
+| 相容機型（13 吋版）| iPad Pro 13 吋（M4、M5）、iPad Air 13 吋（M2、M3、M4）|
+| 鍵盤 | 藍牙鍵盤可從保護殼拆下，用完磁吸收回 |
+| 多裝置 | 最多配對 3 台藍牙裝置，Easy-Switch 鍵切換 |
+| 擺放 | 支架可調角度，iPad 可橫放或直放 |
+| 電力 | 4 顆鈕扣電池，官方標示續航最長 2 年（以每天使用 2 小時計）；鍵盤吸回保護殼時自動關閉 |
+| 售價 | Apple 官網代售 11 吋 NT$5,790、13 吋 NT$6,290 |
+
+**跟 Combo Touch 怎麼分：** 官網對 Combo Touch 的描述是「背光鍵盤與精準觸控板」，Flip Folio 的產品頁則沒有列出觸控板。要用觸控板操作游標選 Combo Touch；主要是打字、又想要鍵盤能拆下來放遠一點，或想直放 iPad 看文件，Flip Folio 比較對題，價格也比同尺寸 Combo Touch 低（11 吋 NT$5,790 對 NT$6,790／Air 版）。
+
+> 這款目前沒有分潤合作連結，本文不附購買連結；可在 Apple 官網或羅技官方通路查詢。
 
 ### iPad mini 鍵盤推薦
 
@@ -337,6 +357,7 @@ iPad 鍵盤的最優解因人而異：
 
 **更新紀錄**
 
+- 2026-12-07：新增羅技 **Flip Folio**（iPad Pro／Air 可拆式鍵盤保護殼）一節，並補進規格總表、決策樹與機型相容表；依 Apple 台灣官網重新查證全部售價（巧控鍵盤、Combo Touch 價格與 09-28 相同）。
 - 2026-11-12：iPad mini 段的 Keys-To-Go 2 補上蝦皮官方旗艦館連結與標價。
 - 2026-09-28（二）：**更正**：舊版實測說明寫 K380 為作者實際使用款型，經確認並非如此，已改為全文未實測，並移除 K380、Combo Touch 段落中的個人評分與第一手描述。
 - 2026-09-28：依 Apple、羅技台灣官網重新查證相容機型與售價。新增官方相容表與 iPad Air M4、Air 11／13 吋、iPad（A16）、iPad Pro M5、iPad mini 各節；更正 Folio Touch 相容機型（舊版誤植支援 iPad 第 10 代）；Apple 巧控鍵盤售價更新為官網現價。
