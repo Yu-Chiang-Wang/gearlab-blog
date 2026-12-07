@@ -155,7 +155,9 @@ Acton 與 Stanmore 已有第四代，官網查證時（2026-10-05）III、IV 兩
 ![Marshall Stanmore III 家用藍牙喇叭](/images/marshall/stanmore-iii-official.jpg)
 *家用中階款 Stanmore III，多了 RCA 輸入（圖片來源：Marshall 官方網站）*
 
-> 家用系列本文暫不放購買連結；可用台灣官網商品頁的「Find a retailer」查詢經銷商。
+> 👉 家用三款在蝦皮「Marshall 官方旗艦」看現行售價：[Acton IV](https://s.shopee.tw/8Krf2yZ3mv)｜[Stanmore IV](https://s.shopee.tw/1gKl6kU4Sx)｜[Woburn III](https://s.shopee.tw/2BH1hhUWRL)
+>
+> 官方旗艦目前上架的是 Acton、Stanmore 的第四代；想買第三代的話，下單前請在商品頁確認型號與「公司貨／台灣保固」標示。
 
 ---
 
@@ -209,7 +211,7 @@ Marshall 選購其實就兩個問題：**「會不會離開插座？」** 決定
 
 型號和售價會隨改版變動，出手前建議先到官網確認現行版本，再比對通路售價：
 
-> 🛒 蝦皮「Marshall 官方旗艦」：[Willen II](https://s.shopee.tw/gS5cg7ocU)｜[Emberton III](https://s.shopee.tw/qlVoz7BHX)｜[Middleton II](https://s.shopee.tw/LpFE495IS)
+> 🛒 蝦皮「Marshall 官方旗艦」：[Willen II](https://s.shopee.tw/gS5cg7ocU)｜[Emberton III](https://s.shopee.tw/qlVoz7BHX)｜[Middleton II](https://s.shopee.tw/LpFE495IS)｜[Acton IV](https://s.shopee.tw/8Krf2yZ3mv)｜[Stanmore IV](https://s.shopee.tw/1gKl6kU4Sx)｜[Woburn III](https://s.shopee.tw/2BH1hhUWRL)
 
 ---
 
