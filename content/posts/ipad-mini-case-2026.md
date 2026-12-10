@@ -3,7 +3,7 @@ title: "iPad mini 保護殼推薦 2026：A20 Pro 和 mini 6／7 的殼不能通�
 date: 2026-11-02T08:00:00+08:00
 lastmod: 2026-11-02T08:00:00+08:00
 draft: false
-description: "2026 年的新 iPad mini（A20 Pro）機身比第 6 代與 A17 Pro 窄 2.2 公釐、薄 0.9 公釐，舊殼不能沿用。這篇用 Apple 官方技術規格對照三代機身尺寸、整理兩款原廠聰穎雙面夾的官方相容機型，並列出蝦皮上標示 mini 6／7 的保護殼與下單前要檢查的地方。"
+description: "2026 年的新 iPad mini（A20 Pro）機身比第 6 代與 A17 Pro 窄 2.2 公釐、薄 0.9 公釐，舊殼不能沿用。這篇用 Apple 官方技術規格對照三代機身尺寸、整理兩款原廠聰穎雙面夾的官方相容機型，並列出蝦皮上已標示 A20 Pro 與標示 mini 6／7 的保護殼與下單前要檢查的地方。"
 tags: ["iPad mini", "iPad保護殼", "iPad配件", "Apple Pencil"]
 categories: ["iPad 配件"]
 slug: "ipad-mini-case-2026"
@@ -42,6 +42,7 @@ faq:
 - **第 6 代與 A17 Pro（俗稱 mini 7）是同一組**：機身尺寸相同，Apple 原廠聰穎雙面夾也標示兩代相容。
 - **原廠殼也分兩款**：A20 Pro 版 NT$2,590，官方相容欄位只列 A20 Pro。
 - **蝦皮上寫「mini 6／7」的殼不適用 A20 Pro**：買殼前先在設定裡確認型號名稱。
+- **蝦皮上已標示 A20 Pro 的殼**：整理在[第三節](#三蝦皮上的第三方保護殼a20-pro-和-mini-67-分開看)。
 
 ---
 
@@ -84,7 +85,20 @@ faq:
 
 ---
 
-## 三、蝦皮上標示 mini 6／7 的保護殼（不適用 A20 Pro）
+## 三、蝦皮上的第三方保護殼：A20 Pro 和 mini 6／7 分開看
+
+### 蝦皮上已標示 A20 Pro 的保護殼（2026-12-10）
+
+以下 4 款的商品名稱都寫了 A20 Pro（或 mini 8）。同樣沒有實測、不排名；品名與價格取自 2026-12-10 蝦皮賣場資料，會變動，以商品頁為準。
+
+| 款式 | 賣場 | 類型 | 12-10 價格 | 下單前確認 |
+|---|---|---|---:|---|
+| [聰穎雙面夾 磁吸無邊框保護殼](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F1177960060%2F41186686696&affiliate_id=16336070025&sub_id=claude-minicase---) | Ganke丨鋼克3C數碼 | 磁吸雙面夾 | NT$339 | 同一頁也賣 mini 6／7，規格選單選 A20 Pro |
+| [Ringke Fusion 透明保護套帶筆筒](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F432885341%2F46569998555&affiliate_id=16336070025&sub_id=claude-minicase---) | Ringke Original | 透明背殼＋筆筒 | NT$949 | 筆筒放得下你那支筆 |
+| [DUX DUCIS DOMO 筆槽防摔皮套](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F137703556%2F46321799100&affiliate_id=16336070025&sub_id=claude-minicase---) | DUX DUCIS 官方旗艦店 | 三折皮套＋筆槽 | NT$350 | 筆吸在側邊時能不能充電（見第四節） |
+| [手提支架防摔殼 肩帶筆槽](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F255364059%2F24888816175&affiliate_id=16336070025&sub_id=claude-minicase---) | LEIKEI 利基通訊旗艦店 | 加厚防摔＋手提支架 | NT$399 | 同一頁也賣 mini 6／7，規格選單選 A20 |
+
+### 標示 mini 6／7 的保護殼（不適用 A20 Pro）
 
 以下 5 款的商品頁標題都寫了 mini 6 與 mini 7，**只適用第 6 代與 A17 Pro**。本文沒有實測，不排名；價格為 2026-10-30 蝦皮賣場資料，會變動，以商品頁為準。
 
@@ -97,7 +111,7 @@ faq:
 | [360° 旋轉殼](https://s.shopee.tw/5qABmAAcM9) | Gadget Fusion | 可直橫旋轉的支架殼 | NT$129 | 規格選單選 mini 6／7 |
 
 - **規格選單是最容易出錯的地方**：這類賣場常把 Air、Pro、mini 甚至不同世代放在同一頁，選單選錯就會收到別的尺寸。
-- 拿的是 A20 Pro：上表都不適用，先看第二節的原廠款，或等賣場把 A20 Pro 加進相容清單。
+- 拿的是 A20 Pro：上表都不適用，看本節上方 A20 Pro 那張表，或第二節的原廠款。
 
 ---
 
