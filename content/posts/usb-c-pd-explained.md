@@ -29,6 +29,8 @@ faq:
 - **為什麼需要它**：一條 USB-C 線要同時能充耳機（5V）和筆電（20V），必須有協定來談，不能直接硬送
 - **最需要知道的一件事**：**PD 的瓶頸常常不在充電器，而在線材**——超過 3A（約 60W 以上）需要線材內含 E-marker 晶片，用錯線會直接被限速
 
+> 🛒 **看懂規格後想直接挑款**：[GaN 充電器推薦](/posts/best-gan-charger-2026/)（依瓦數區間）・[MacBook 充電器推薦](/posts/best-macbook-charger-2026/)（依機型）・[Type-C 充電線推薦](/posts/usb-c-charging-cable/)（E-marker／瓦數對照）。三篇含分潤連結，各文頂部另有揭露；想先自己判斷，直接跳到[第八節的檢查順序](#八所以買充電器該看什麼)。
+
 ---
 
 ## 一、PD 到底在「協商」什麼
@@ -182,7 +184,7 @@ USB-C 線材依據能承受的電流分成兩類：
 
 想知道 GaN（氮化鎵）跟 PD 的關係、以及為什麼現在的 PD 充電器都做得那麼小，可以接著看 [GaN 充電器是什麼](/posts/what-is-gan-charger/)——簡單說 **PD 管的是「怎麼送電」，GaN 管的是「用什麼材料送」**，兩者是互補而不是二選一。iPad 接 Hub 想邊用邊充的話，Hub 上那格 PD 充電孔怎麼看，另外整理在 [iPad USB-C Hub 怎麼選](/posts/ipad-usb-c-hub-guide/)。
 
-實際挑款可以參考站內這兩篇實測整理：
+實際挑款可以參考站內這兩篇選購整理：
 
 - [GaN 充電器推薦](/posts/best-gan-charger-2026/)——各瓦數區間的通用選擇
 - [MacBook 充電器推薦](/posts/best-macbook-charger-2026/)——依 MacBook 機型對號入座（含作者實機照與第一手實測）

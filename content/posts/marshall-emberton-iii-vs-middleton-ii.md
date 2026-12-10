@@ -34,6 +34,8 @@ faq:
 - **反直覺的一點**：官方標示的續航（32+ 對 30+ 小時）和最大音壓（90 對 87 dB SPL @1 m）都是**體積小的 Emberton III 比較高**——規格表撐不起「大的比較大聲」這個直覺。
 - **怎麼選**：會背著走、掛包、單手拿 → Emberton III；需要反向充電、有線輸入、可換電池，或多半固定放在營地、客廳外圍 → Middleton II。
 
+> 👉 已經知道要哪台？蝦皮「Marshall 官方旗艦」現行售價：[Emberton III](https://s.shopee.tw/1BOMDbJw6G)｜[Middleton II](https://s.shopee.tw/114w1IKZRF)（下單前建議先看[第七節的四個檢查](#七下單前的四個檢查)）
+
 ---
 
 ## 一、官方規格逐項對照

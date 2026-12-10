@@ -151,7 +151,7 @@ A20 Pro 與 A17 Pro 都支援 Apple Pencil Pro 與 USB-C 款，第 6 代支援�
 
 - ✏️ **mini 該配哪一支 Apple Pencil** → [Apple Pencil 比較](/posts/apple-pencil-comparison/)
 - ⌨️ **mini 沒有原廠鍵盤，藍牙鍵盤怎麼選** → [iPad 鍵盤推薦 2026](/posts/ipad-keyboard-2026/)
-- 🛡️ **螢幕保護貼要不要貼** → [iPad 保護貼怎麼選](/posts/ipad-screen-protector-guide/)
+- 🛡️ **A20 Pro 的螢幕保護貼** → [iPad mini A20 Pro 保護貼怎麼挑](/posts/ipad-mini-a20-pro-screen-protector/)・不確定要不要貼 → [iPad 保護貼怎麼選](/posts/ipad-screen-protector-guide/)
 - 📱 **用的是 Air 或 Pro** → [iPad Air 保護殼推薦](/posts/ipad-air-case-2026/)・[iPad Pro 保護殼推薦](/posts/ipad-pro-case-2026/)
 
 ---

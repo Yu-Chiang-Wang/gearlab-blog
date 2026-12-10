@@ -5,7 +5,7 @@ lastmod: 2026-09-28T12:00:00+08:00
 draft: false
 description: "剛入手 iPad 的學生看這篇。預算有限不用一次買齊，照「保護殼→充電→鍵盤→手寫」的優先順序對號入座，附文組/理工不同科系組合與宿舍一條線同時充 iPad、手機、筆電的省位方案。"
 tags: ["iPad", "iPad配件", "學生", "iPad鍵盤", "GaN充電器", "3C推薦"]
-categories: ["iPad配件"]
+categories: ["iPad 配件"]
 slug: "ipad-student-accessories"
 author: "史貝克 / GearLab"
 faq:

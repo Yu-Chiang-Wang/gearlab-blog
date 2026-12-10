@@ -5,7 +5,7 @@ lastmod: 2026-09-28T12:00:00+08:00
 draft: false
 description: "iPad 保護殼、螢幕保護貼、觸控筆、鍵盤怎麼選？2026 懶人包按預算整理四大類配件，從 NT$300 入門到旗艦款照需求對號入座，直接避開踩雷款。"
 tags: ["iPad", "iPad配件", "iPad保護殼", "Apple Pencil", "iPad鍵盤", "3C推薦"]
-categories: ["iPad配件"]
+categories: ["iPad 配件"]
 slug: "best-ipad-accessories-2026"
 author: "史貝克 / GearLab"
 cover:
