@@ -45,6 +45,8 @@ cover:
 
 一句話：**規格表用來「刪去」，耳朵用來「決定」。**
 
+> 🔊 **已經在看藍牙喇叭**：用本文的 4 個數字直接比實際機種——[Marshall 全系列規格對照](/posts/marshall-bluetooth-speaker-guide/)・[Emberton III vs II](/posts/marshall-emberton-iii-vs-ii/)・[Emberton III vs Middleton II](/posts/marshall-emberton-iii-vs-middleton-ii/)・[Willen II vs Willen](/posts/marshall-willen-ii-vs-willen/)。這幾篇含分潤連結，各文頂部另有揭露。
+
 ---
 
 ## 看懂規格表：4 個關鍵數字

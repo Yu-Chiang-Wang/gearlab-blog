@@ -44,6 +44,8 @@ Emberton III 在 2024 年上市，但 Emberton II 沒有跟著消失——官網
 一句話版本：**價差不到 15% 就直上 III，超過 25% 才輪到 II 有討論空間。**
 
 > 👉 [蝦皮「Marshall 官方旗艦」：Emberton III 現行售價](https://s.shopee.tw/W8fQNCqk5)（Emberton II 該賣場查證時未上架）
+>
+> 還在猶豫尺寸：想要更大聲、反向充電或可換電池 → [Emberton III vs Middleton II](/posts/marshall-emberton-iii-vs-middleton-ii/)；想要更小、掛包帶著走 → [Willen II vs Willen](/posts/marshall-willen-ii-vs-willen/)。
 
 ## 兩代規格逐項對照
 
