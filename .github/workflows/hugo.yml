@@ -28,7 +28,8 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          # 2026-12-11 固定版本（原為 latest）：避免 Hugo 移除已棄用功能時部署突然失敗；升級前先本機測過再改這裡
+          hugo-version: '0.172.0'
           extended: true
       - name: Build
         run: hugo --minify --cleanDestinationDir
