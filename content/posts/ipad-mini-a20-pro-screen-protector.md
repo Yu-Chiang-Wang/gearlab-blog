@@ -100,18 +100,21 @@ Apple 新聞稿寫首波國家與地區 11 月 6 日起才陸續送達，很多�
 - **類紙膜暫時沒收**：有品牌在官網列出 A20 Pro 類紙膜，但我們在查證日無法逐字讀取那些商品頁，就先不列，等能查證再補。
 - **蝦皮上的款式**：蝦皮賣場標示更新得比品牌官網慢，看到「mini 6／7／8 通用」這種寫法，先請賣家提供 A20 Pro 的實際貼合圖，再確認圓角與前鏡頭有沒有對上。
 
-### 蝦皮上品名已寫 A20 Pro 的款式（2026-12-10）
+### 蝦皮上品名已寫 A20 Pro／mini 8 的款式（2026-12-11 更新）
 
-下表只收**品牌官方賣場、且商品名稱本身寫了 A20 Pro** 的款式；品名與價格取自 2026-12-10 蝦皮賣場資料，會變動，以商品頁為準。一樣沒有實測、不排名。
+下表只收**品牌官方賣場、且商品名稱本身寫了 A20 Pro 或 mini 8** 的款式；品名與價格取自 2026-12-10／12-11 蝦皮賣場資料，會變動，以商品頁為準。一樣沒有實測、不排名。
 
 | 品名（依蝦皮商品頁） | 類型 | 賣場 | 12-10 價格 |
 |---|---|---|---:|
+| [ESR億色 iPad mini 8/7/6 高清鋼化玻璃保護貼 2片裝](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F75614991%2F11349323260&affiliate_id=16336070025&sub_id=claude-a20sp---) | 透明玻璃 | ESR億色官方旗艦店 | NT$990（2 片） |
+| [ESR億色 康寧原廠授權高清鋼化玻璃保護貼（iPad 全系列，含 mini 8）](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F75614991%2F46711606894&affiliate_id=16336070025&sub_id=claude-a20sp---) | 透明玻璃 | ESR億色官方旗艦店 | NT$990 |
 | [HODA iPad mini8（A20 Pro）8.5吋 亮面玻璃保護貼 附太空艙 Fold 貼膜神器](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F6935945%2F54572453449&affiliate_id=16336070025&sub_id=claude-a20sp---) | 透明玻璃 | HODA 官方旗艦店 | NT$790 |
 | [Ringke Easy Slide Glass 適用於 iPad mini (A20 Pro) 鋼化玻璃屏幕保護膜](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F432885341%2F47022330197&affiliate_id=16336070025&sub_id=claude-a20sp---) | 透明玻璃 | Ringke Original | NT$699 |
 | [DUX DUCIS Apple iPad Mini 8 (A20 Pro) 畫紙膜 可拆卸水洗](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F137703556%2F54021768976&affiliate_id=16336070025&sub_id=claude-a20sp---) | 類紙膜（可拆式） | DUX DUCIS 官方旗艦店 | NT$349 |
 
 - 「附太空艙」「可拆卸水洗」是商品名稱上的字樣，本文沒有驗證。可拆式類紙膜要疊在透明貼上用，裝殼前先看第四節。
 - 同一品牌在蝦皮常有多個轉賣賣場、價格不同；上表選的是品牌官方賣場。
+- **ESR 兩款是多機型共用商品頁**（mini 8／7／6，康寧款更涵蓋全系列 iPad），下單時規格選單要選 mini 8（A20 Pro）。這兩款與上方表格的 ESR 台灣官網款是同一品牌，可以比價後擇一。
 
 ---
 

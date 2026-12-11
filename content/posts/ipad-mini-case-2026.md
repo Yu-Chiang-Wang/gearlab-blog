@@ -87,12 +87,15 @@ faq:
 
 ## 三、蝦皮上的第三方保護殼：A20 Pro 和 mini 6／7 分開看
 
-### 蝦皮上已標示 A20 Pro 的保護殼（2026-12-10）
+### 蝦皮上已標示 A20 Pro 的保護殼（2026-12-11 更新）
 
-以下 4 款的商品名稱都寫了 A20 Pro（或 mini 8）。同樣沒有實測、不排名；品名與價格取自 2026-12-10 蝦皮賣場資料，會變動，以商品頁為準。
+以下 7 款的商品名稱都寫了 A20 Pro（或 mini 8）。同樣沒有實測、不排名；品名與價格取自 2026-12-10／12-11 蝦皮賣場資料，會變動，以商品頁為準。
 
 | 款式 | 賣場 | 類型 | 12-10 價格 | 下單前確認 |
 |---|---|---|---:|---|
+| [ESR 雅置系列支架透明保護殼](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F75614991%2F22032117888&affiliate_id=16336070025&sub_id=claude-minicase---) | ESR億色官方旗艦店 | 透明背殼＋支架 | NT$899 | 同一頁也賣 mini 7／6，規格選單選 mini 8 |
+| [ESR 優觸磁吸雙面夾 三折支架 搭扣款](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F75614991%2F11946117299&affiliate_id=16336070025&sub_id=claude-minicase---) | ESR億色官方旗艦店 | 磁吸雙面夾＋搭扣 | NT$899 | 同一頁也賣 mini 7／6，規格選單選 mini 8 |
+| [ESR 巧匯系列透明防摔殼](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F75614991%2F13210667676&affiliate_id=16336070025&sub_id=claude-minicase---) | ESR億色官方旗艦店 | 透明防摔殼 | NT$599 | 同一頁也賣 mini 7／6，規格選單選 mini 8 |
 | [聰穎雙面夾 磁吸無邊框保護殼](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F1177960060%2F41186686696&affiliate_id=16336070025&sub_id=claude-minicase---) | Ganke丨鋼克3C數碼 | 磁吸雙面夾 | NT$339 | 同一頁也賣 mini 6／7，規格選單選 A20 Pro |
 | [Ringke Fusion 透明保護套帶筆筒](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F432885341%2F46569998555&affiliate_id=16336070025&sub_id=claude-minicase---) | Ringke Original | 透明背殼＋筆筒 | NT$949 | 筆筒放得下你那支筆 |
 | [DUX DUCIS DOMO 筆槽防摔皮套](https://s.shopee.tw/an_redir?origin_link=https%3A%2F%2Fshopee.tw%2Fproduct%2F137703556%2F46321799100&affiliate_id=16336070025&sub_id=claude-minicase---) | DUX DUCIS 官方旗艦店 | 三折皮套＋筆槽 | NT$350 | 筆吸在側邊時能不能充電（見第四節） |
