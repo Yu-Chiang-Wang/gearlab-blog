@@ -1,7 +1,7 @@
 ---
 title: "Marshall 藍牙喇叭怎麼選？從 Emberton 到 Woburn 全系列一次搞懂"
 date: 2026-07-08T10:00:00+08:00
-lastmod: 2026-10-06T08:00:00+08:00
+lastmod: 2026-12-14T08:00:00+08:00
 draft: false
 description: "Marshall 藍牙喇叭型號多到眼花？這篇把全系列拆成「攜帶型」與「家用型」兩條線：Willen、Emberton、Middleton、Kilburn、Acton、Stanmore、Woburn 差在哪、各適合誰，用官方規格表一次比清楚，看完就知道你該買哪一台。"
 tags: ["藍牙喇叭", "Marshall", "音響", "無線喇叭", "3C推薦"]
@@ -30,7 +30,7 @@ cover:
 
 > **實測說明：** 我還沒有入手 Marshall 實機（真的很想要），本文是我自己買前做功課的整理：所有規格、功能均取自 Marshall 官方網站的產品頁，重點放在「型號之間怎麼比、怎麼選」，不包含主觀音質評價。下單前請以官網商品頁的最新規格與售價為準。
 
-> **資料來源：** 型號與規格取自 [Marshall 官網喇叭總覽](https://www.marshall.com/tw/en/speakers) 與各產品頁（[Acton IV](https://www.marshall.com/us/en/product/acton-iv)、[Stanmore IV](https://www.marshall.com/us/en/product/stanmore-iv) 等），最後查證 2026-10-05。
+> **資料來源：** 型號與規格取自 [Marshall 官網喇叭總覽](https://www.marshall.com/tw/en/speakers) 與各產品頁（[Acton IV](https://www.marshall.com/us/en/product/acton-iv)、[Stanmore IV](https://www.marshall.com/us/en/product/stanmore-iv) 等），最後查證 2026-10-05；2026-12-14 以美國官網喇叭總覽複查現行型號與上架狀態。
 
 ---
 
@@ -123,7 +123,7 @@ Marshall 藍牙喇叭其實就兩大類，先選對「線」，再挑型號：
 
 ### Acton IV / Stanmore IV 和第三代差在哪
 
-Acton 與 Stanmore 已有第四代，官網查證時（2026-10-05）III、IV 兩代同時在賣。Woburn 沒有第四代，仍是 Woburn III。以下第四代數字取自官網產品頁的規格表：
+Acton 與 Stanmore 已有第四代，官網查證時（2026-10-05）III、IV 兩代同時在賣。Woburn 沒有第四代，仍是 Woburn III（2026-12-14 複查仍是，見[還沒出的型號](#emberton-ivwoburn-iv-出了嗎)）。以下第四代數字取自官網產品頁的規格表：
 
 | | Acton III | **Acton IV** | Stanmore III | **Stanmore IV** |
 |---|---|---|---|---|
@@ -167,13 +167,22 @@ Acton 與 Stanmore 已有第四代，官網查證時（2026-10-05）III、IV 兩
 
 | 型號 | 官網列在哪一類 | 備註 |
 |---|---|---|
-| Stockwell III | Portable | Stockwell II 也還在列表上 |
+| Stockwell III | Portable | Stockwell II 仍在列表上，但 2026-12-14 標示售完 |
 | Tufton | Portable | — |
-| Emberton II、Kilburn II | Portable | 上一代，與 III 代並列販售 |
+| Emberton II、Kilburn II | Portable | 上一代。2026-12-14 美國官網 Emberton II 標示售完，Kilburn II 仍有售 |
 | Bromley 150／450／750 | Portable（Party） | Bromley 150 在台灣站標示 Coming soon |
 | Heston 60／120、Heston Sub 200 | Home（TV Sound） | 電視用聲霸與重低音 |
+| Heddon | 美國官網喇叭列表 | 音樂串流中樞，第四代家用款 Auracast 多台同步用的廣播端；台灣是否上架未查證 |
 
 這幾款本文沒有逐項查規格，所以不做比較、也不給建議；有需要請直接看官網產品頁。
+
+### Emberton IV、Woburn IV 出了嗎？
+
+**截至 2026-12-14，都還沒有。** 當天美國官網喇叭總覽列出 52 個品項，攜帶型的 Emberton 最新仍是 **Emberton III**（另有限定色與聯名款，型號都是 III），家用型的 Woburn 最新仍是 **Woburn III**。
+
+家用系列目前只有兩款進到第四代：**Acton IV 與 Stanmore IV**，Marshall 集團在 2026 年 7 月 7 日發布新聞稿公布，兩代規格差異見[上方對照表](#acton-iv--stanmore-iv-和第三代差在哪)。
+
+搜尋時看到「Emberton 4」「Woburn IV」的字眼，目前都找不到對應的官方商品頁。判斷方式很簡單：**以 Marshall 官網商品頁的型號名稱為準**，沒有官方商品頁的型號就是還沒上市。也因此，現在要買 Emberton 或 Woburn 不需要「等下一代」——就算之後真的推出，以 Acton、Stanmore 的前例，新舊代會並賣一段時間（2026-12-14 美國官網上 Acton III、Stanmore III 仍在賣，且掛著節慶折扣）（Emberton 的世代取捨見 [Emberton III 和 II 差在哪](/posts/marshall-emberton-iii-vs-ii/)）。
 
 ---
 
@@ -220,5 +229,6 @@ Marshall 選購其實就兩個問題：**「會不會離開插座？」** 決定
 - 2026-10-06：依 Marshall 官網重新查證型號（查證日 2026-10-05）。新增 Acton IV、Stanmore IV 與第三代的規格對照；更新「能不能多台配對」的說明（第四代支援 Auracast 多喇叭同步）；新增官網其他型號一覽；移除「官網以台幣標價」的敘述（查證時無法確認標價幣別）。
 - 2026-10-10：更正「在台灣怎麼買」與常見問題中關於台灣官網的說明。查證 Emberton III、Middleton II、Acton IV 的台灣官網商品頁，皆以美元標價、僅提供經銷商查詢、沒有線上購買功能，故不再把官網列為可直接下單並享台灣官方保固的通路。
 - 2026-10-30：購買連結由 Marshall 官網聯盟連結改為蝦皮商城「Marshall 官方旗艦」賣場的型號連結（台灣官網不提供線上購買，見 2026-10-10 查證）。規格與內文未變。
+- 2026-12-14：以美國官網喇叭總覽複查型號。新增「Emberton IV、Woburn IV 出了嗎？」一節（截至查證日皆未推出）；「官網其他型號」表更新 Emberton II、Stockwell II 已標售完，新增 Heddon 串流中樞。主力七款的規格數字本次未重查。
 
 *本站其他選購指南：[GaN 充電器怎麼挑](/posts/best-gan-charger-2026/)・[Type-C 充電線怎麼挑](/posts/usb-c-charging-cable/)・[iPad 配件新手指南](/posts/best-ipad-accessories-2026/)*
