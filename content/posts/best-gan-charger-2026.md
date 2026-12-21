@@ -1,7 +1,7 @@
 ---
 title: "2026 GaN 充電器推薦：五款高 CP 值規格比較，依需求對號入座"
 date: 2026-05-11T12:00:00+08:00
-lastmod: 2026-09-28T12:00:00+08:00
+lastmod: 2026-12-21T08:00:00+08:00
 draft: false
 description: "2026 年 GaN 充電器怎麼選？整理五款熱門款的官方規格，從輕巧 45W 單孔到 140W 三孔，附多孔同時充電的官方功率分配表，看清楚插滿後每孔剩多少瓦再買。"
 tags: ["GaN充電器", "充電器推薦", "3C", "iPad", "MacBook", "Anker", "UGREEN"]
@@ -35,7 +35,7 @@ itemlist:
   - name: "Anker 735 GaNPrime 65W"
     position: 3
     brand: "Anker"
-    description: "65W 三孔（2C1A），單孔最大 65W"
+    description: "65W 三孔（2C1A），單孔最大 65W；Anker 美國官網已下架，買前確認賣場庫存"
     url: "https://s.shopee.tw/907DXyCAK7"
   - name: "UGREEN Nexode 140W"
     position: 4
@@ -55,7 +55,7 @@ itemlist:
 
 > **實測說明：** 本文五款（No.1–No.5）**皆未經作者實機驗證**，規格以品牌官方頁面為主；官方頁面查不到的項目，會註明來源（例如第三方拆解報告）或寫「以商品頁標示為準」。作者自己實際在用的 GaN 充電器是**綠聯 65W CD275（2C1A）**，第一手使用紀錄在 [MacBook 充電器推薦](/posts/best-macbook-charger-2026/)，本文只引用其中「多孔降速」的實際觀察。
 >
-> **資料來源：** Anker 官網規格頁、UGREEN 官方商店規格、ChargerLAB 拆解報告（Baseus 機身標示），最後查證 2026-09-28。
+> **資料來源：** Anker 官網規格頁、UGREEN 官方商店規格、ChargerLAB 拆解報告（Baseus 機身標示），最後查證 2026-09-28；Anker 735 上架狀態與 Prime 67W 對照依 Anker 官網與官方支援文章，2026-12-21 複查。
 
 ---
 
@@ -67,7 +67,7 @@ itemlist:
 |---|---|---|---|---|
 | 輕巧出門，只帶一顆 | Anker Nano 45W | 1C | 45W | 45W |
 | 一顆多機、預算中等 | UGREEN Nexode 65W 三孔 | 三孔 | 65W | 以商品頁標示為準 |
-| 一顆充三機，要官方分配表 | Anker 735 GaNPrime 65W | 2C1A | 65W | 65W |
+| 一顆充三機，要官方分配表 | Anker 735 GaNPrime 65W（⚠️ 美國官網已下架，見 No.3） | 2C1A | 65W | 65W |
 | MacBook Pro 14"/16" 重度用戶 | UGREEN Nexode 140W | 2C1A | 140W | 140W（C1）|
 | 預算入門 | Baseus GaN5 Pro 65W | 2C1A | 65W | 65W |
 
@@ -183,6 +183,23 @@ Anker 官網規格（型號 A2692）：
 
 👉 [Anker 735 蝦皮選購](https://s.shopee.tw/907DXyCAK7)
 
+#### ⚠️ 2026-12 現況：735 官網下架，接替款 Prime 67W 差在哪
+
+2026-12-21 複查：Anker **美國官網**的 735（型號 A2668）商品頁已經導向充電器總覽頁，**澳洲、紐西蘭官網**標示 Sold Out。台灣賣場還有庫存時，上面的分配表照樣適用；買不到的話，Anker 官方支援文章拿來和 735 對照的是 **Anker Prime 67W（型號 A2669）**，差異整理如下：
+
+| 項目 | Anker 735（GaNPrime 65W） | Anker Prime 67W |
+|---|---|---|
+| 型號 | A2668 | A2669 |
+| 兩孔同時用 | USB-C2＋USB-A 合計最多 **24W** | **任兩孔**同時用都能給到 65W，與插的順序無關 |
+| 美規尺寸 | 38.2 × 29.1 × 66.1 mm | 39.8 × 38.5 × 50.3 mm |
+| 美規重量 | 132 g | 135.7 g |
+
+讀法：735 的痛點是「C2＋A 只剩 24W」，Prime 67W 把這個限制拿掉了——如果你常同時插兩台需要快充的裝置（例如 iPad＋iPhone），Prime 67W 比較不用記插孔順序；代價是機身較方正、重 3.7 g，差距很小。
+
+> 本站目前**沒有 Prime 67W 的分潤合作連結**；要買請直接在 Anker 台灣官方通路或蝦皮品牌旗艦店搜尋型號 A2669，確認是台灣公司貨（有 BSMI「R」字標識）。
+
+<small>來源：Anker 官方支援文章〈What are the differences between Anker Prime 67W Charger and Anker GaNPrime 65W Charger?〉（service.anker.com）、Anker 美國／澳洲／紐西蘭官網 A2668 頁面，2026-12-21 查證。</small>
+
 ---
 
 ### No.4 MacBook Pro 用：UGREEN Nexode 140W
@@ -239,7 +256,7 @@ MacBook Pro 16" 原廠充電器是 140W。以下是 UGREEN 官方商店 Nexode 1
 |---|---|---|---|---|---|
 | Anker Nano 45W | 1C | 45W | 45W | 只有一孔 | 60g（官方）|
 | UGREEN Nexode 65W 三孔（聯名款）| 三孔 | 以商品頁為準 | 65W | 以商品頁為準 | 以商品頁為準 |
-| Anker 735 65W | 2C1A | 65W | 65W | C2＋A 合計僅 24W | 以商品頁為準 |
+| Anker 735 65W | 2C1A | 65W | 65W | C2＋A 合計僅 24W | 132g（官方，美規）|
 | UGREEN Nexode 140W | 2C1A | 140W | 140W | C1＋C2 各 65W | 以商品頁為準 |
 | Baseus GaN5 Pro 65W | 2C1A | 65W | 65W | C2＋A 合計僅 15W | 以商品頁為準 |
 
@@ -307,4 +324,5 @@ MacBook Pro 16" 原廠充電器是 140W。以下是 UGREEN 官方商店 Nexode 1
 
 **更新紀錄**
 
+- 2026-12-21：Anker 735 官網上架狀態複查（美國官網商品頁已下架、澳／紐 Sold Out），No.3 新增「735 官網下架，接替款 Prime 67W 差在哪」對照表（依 Anker 官方支援文章）；規格總表補上 735 官方重量。
 - 2026-09-28：全面依品牌官方規格重新查證。**更正**：舊版誤標 No.1、No.2 為作者實測款，實際上五款皆未實機驗證，已更正實測說明、標題與內文中的第一手描述；No.2、No.5 舊版誤寫為雙孔，實際連結商品為三孔款；Anker 735 的多孔分配、UGREEN 140W 三孔同充的輸出改為官方數字；移除無法查證的充電時間與售價區間。新增各款官方多孔分配表。
