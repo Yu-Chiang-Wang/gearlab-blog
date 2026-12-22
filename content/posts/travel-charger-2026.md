@@ -164,7 +164,7 @@ itemlist:
    - 要，而且希望筆電拿到 65W 以上 → **Anker Universal Charger 100W**
    - 要，但筆電慢一點沒關係、更在意孔數和 AC 孔 → **Zendure Passport III**
 3. **要插吹風機等電器嗎？**
-   - 要 → 排除 Anker 100W 款；而且**先看電器本身是不是 100–240V**，三款的 AC 孔都不會變壓
+   - 要 → 排除 Anker 100W 款（沒有 AC 孔）；Anker Nano 的 AC 孔上限 6A，大瓦數吹風機也不適合；而且**先看電器本身是不是 100–240V**，三款的 AC 孔都不會變壓
 
 ---
 
